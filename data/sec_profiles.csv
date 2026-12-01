@@ -2488,6 +2488,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1477845,"Annovis Bio, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1478242,IQVIA HOLDINGS INC.,8731,Services-Commercial Physical & Biological Research,08 Industrial Applications and Services,United States,DE,1231,operating,Large accelerated filer,2
 1478320,Adaptive Biotechnologies Corp,2836,"Biological Products, (No Diagnostic Substances)",03 Life Sciences,United States,WA,1231,operating,Large accelerated filer,2
+1478454,"Opportunity Bancorp, Inc.",6022,State Commercial Banks,02 Finance,United States,,1231,operating,Accelerated filer<br>Smaller reporting company,2
 1479094,"STAG Industrial, Inc.",6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,,1231,operating,Large accelerated filer,2
 1479419,"KALA BIO, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1479615,Silence Therapeutics plc,2834,Pharmaceutical Preparations,03 Life Sciences,United Kingdom,X0,,operating,Non-accelerated filer<br>Smaller reporting company,2
@@ -2958,6 +2959,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1601548,"V2X, Inc.",8744,Services-Facilities Support Management Services,07 Trade & Services,United States,IN,1231,operating,Large accelerated filer,2
 1601712,Synchrony Financial,6199,Finance Services,02 Finance,United States,NY,1231,operating,Large accelerated filer,2
 1601830,"RECURSION PHARMACEUTICALS, INC.",2836,"Biological Products, (No Diagnostic Substances)",03 Life Sciences,United States,DE,1231,operating,Large accelerated filer,2
+1602409,"FingerMotion, Inc.",7372,Services-Prepackaged Software,06 Technology,United States,DE,0228,operating,Non-accelerated filer<br>Smaller reporting company,2
 1602658,Investar Holding Corp,6022,State Commercial Banks,02 Finance,United States,LA,1231,operating,Accelerated filer<br>Smaller reporting company,2
 1602842,Orion Digital Corp.,6199,Finance Services,09 Crypto Assets,"British Columbia, Canada",A1,1231,other,Non-accelerated filer,2
 1603015,"Via Transportation, Inc.",7372,Services-Prepackaged Software,06 Technology,United States,DE,1231,operating,<br>Emerging growth company,2
@@ -3785,6 +3787,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1786842,Vontier Corp,3824,Totalizing Fluid Meters & Counting Devices,08 Industrial Applications and Services,United States,DE,1231,operating,Large accelerated filer,2
 1786909,Sibanye Stillwater Ltd,1040,Gold and Silver Ores,01 Energy & Transportation,South Africa,T3,1231,other,Large accelerated filer,2
 1787117,Reformation Inc.,2330,"Women's, Misses':  and Juniors Outerwear",04 Manufacturing,United States,DE,1231,operating,Non-accelerated filer<br>Emerging growth company,2
+1787297,"Remix Therapeutics, Inc.",2836,"Biological Products, (No Diagnostic Substances)",03 Life Sciences,United States,,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1787306,"Arcutis Biotherapeutics, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Large accelerated filer,2
 1787400,"Nkarta, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1787414,Bogota Financial Corp.,6036,"Savings Institutions, Not Federally Chartered",02 Finance,United States,,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
@@ -3988,7 +3991,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1819796,GCM Grosvenor Inc.,6282,Investment Advice,02 Finance,United States,DE,1231,operating,Accelerated filer,2
 1819810,Redwire Corp,3760,Guided Missiles & Space Vehicles & Parts,04 Manufacturing,United States,,1231,operating,Large accelerated filer,2
 1819848,"Joby Aviation, Inc.",3721,Aircraft,04 Manufacturing,United States,DE,1231,operating,Large accelerated filer,2
-1819928,"DoubleVerify Holdings, Inc.",7370,"Services-Computer Programming, Data Processing, Etc.",06 Technology,United States,DE,1231,operating,Large accelerated filer,2
 1819989,Cipher Digital Inc.,6199,Finance Services,09 Crypto Assets,United States,,1231,operating,Large accelerated filer,2
 1819994,Rocket Lab Corp,3760,Guided Missiles & Space Vehicles & Parts,04 Manufacturing,United States,,1231,operating,Large accelerated filer,2
 1820144,Grindr Inc.,7370,"Services-Computer Programming, Data Processing, Etc.",06 Technology,United States,DE,1231,operating,Large accelerated filer,2
@@ -4867,7 +4869,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2002045,GCL Global Holdings Ltd,7372,Services-Prepackaged Software,06 Technology,Singapore,,,other,Accelerated filer<br>Emerging growth company,2
 2002236,SPRINGVIEW HOLDINGS LTD,1520,General Bldg Contractors - Residential Bldgs,05 Real Estate & Construction,Cayman Islands,E9,1231,other,Non-accelerated filer<br>Emerging growth company,2
 2002453,STAK Inc.,3533,Oil & Gas Field Machinery & Equipment,01 Energy & Transportation,China,E9,,other,Non-accelerated filer<br>Emerging growth company,2
-2002473,Bowhead Specialty Holdings Inc.,6331,"Fire, Marine & Casualty Insurance",02 Finance,United States,DE,1231,operating,<br>Emerging growth company,2
 2002660,"Pershing Square USA, Ltd.",,,,United States,DE,1231,other,,2
 2002988,"Retension Pharmaceuticals, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,other,<br>Emerging growth company,2
 2003061,Star Fashion Culture Holdings Ltd,7310,Services-Advertising,07 Trade & Services,China,,,other,Non-accelerated filer<br>Emerging growth company,2
