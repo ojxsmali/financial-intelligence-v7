@@ -449,7 +449,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 314227,"TOMI Environmental Solutions, Inc.",2860,Industrial Organic Chemicals,08 Industrial Applications and Services,United States,FL,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 314489,FIRST BUSEY CORP /NV/,6022,State Commercial Banks,02 Finance,United States,NV,1231,operating,Large accelerated filer,2
 314590,SASOL LTD,1311,Crude Petroleum & Natural Gas,01 Energy & Transportation,South Africa,T3,0630,other,Large accelerated filer,2
-314808,Valaris Ltd,1381,Drilling Oil & Gas Wells,01 Energy & Transportation,Bermuda,,1231,operating,Large accelerated filer,2
 315189,DEERE & CO,3523,Farm Machinery & Equipment,06 Technology,United States,DE,1101,operating,Large accelerated filer,2
 315213,ROBERT HALF INC.,7363,Services-Help Supply Services,07 Trade & Services,United States,DE,1231,operating,Large accelerated filer,2
 315293,Aon plc,6411,"Insurance Agents, Brokers & Service",02 Finance,Ireland,L2,1231,operating,Large accelerated filer,2
@@ -466,7 +465,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 318673,SECURITY NATIONAL FINANCIAL CORP,6199,Finance Services,02 Finance,United States,UT,1231,operating,Accelerated filer<br>Smaller reporting company,2
 318833,TEAM INC,7600,Services-Miscellaneous Repair Services,07 Trade & Services,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 319201,KLA CORP,3827,Optical Instruments & Lenses,08 Industrial Applications and Services,United States,DE,0630,operating,Large accelerated filer,2
-319654,PERMIAN BASIN ROYALTY TRUST,6792,Oil Royalty Traders,01 Energy & Transportation,United States,TX,1231,operating,,2
 319655,SAN JUAN BASIN ROYALTY TRUST,6792,Oil Royalty Traders,01 Energy & Transportation,United States,TX,1231,operating,,2
 320017,"LISATA THERAPEUTICS, INC.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 320121,TELOS CORP,7373,Services-Computer Integrated Systems Design,06 Technology,United States,MD,1231,operating,Accelerated filer<br>Smaller reporting company,2
@@ -507,7 +505,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 701985,"Bath & Body Works, Inc.",5990,"Retail-Retail Stores, NEC",07 Trade & Services,United States,DE,0130,operating,Large accelerated filer,2
 702165,NORFOLK SOUTHERN CORP,4011,"Railroads, Line-Haul Operating",01 Energy & Transportation,United States,VA,1231,operating,Large accelerated filer,2
 703351,"BRINKER INTERNATIONAL, INC",5812,Retail-Eating  Places,07 Trade & Services,United States,DE,0630,operating,Large accelerated filer,2
-703604,"Distribution Solutions Group, Inc.",5080,"Wholesale-Machinery, Equipment & Supplies",07 Trade & Services,United States,DE,1231,operating,Accelerated filer,2
 704440,"KORU Medical Systems, Inc.",3841,Surgical & Medical Instruments & Apparatus,08 Industrial Applications and Services,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 704532,ONTO INNOVATION INC.,3829,"Measuring & Controlling Devices, NEC",08 Industrial Applications and Services,United States,DE,1226,operating,Large accelerated filer,2
 705432,SOUTHSIDE BANCSHARES INC,6022,State Commercial Banks,02 Finance,United States,TX,1231,operating,Large accelerated filer,2
@@ -737,7 +734,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 799233,HEARTLAND EXPRESS INC,4213,Trucking (No Local),01 Energy & Transportation,United States,NV,1231,operating,Accelerated filer,2
 799288,"LANDS' END, INC.",5651,Retail-Family Clothing Stores,07 Trade & Services,United States,DE,0131,operating,Accelerated filer,2
 799292,"M/I HOMES, INC.",1531,Operative Builders,05 Real Estate & Construction,United States,OH,1231,operating,Large accelerated filer,2
-799850,AMERICAS CARMART INC,5500,Retail-Auto Dealers & Gasoline Stations,07 Trade & Services,United States,TX,0430,operating,Accelerated filer<br>Smaller reporting company,2
 800457,DONEGAL GROUP INC,6331,"Fire, Marine & Casualty Insurance",02 Finance,United States,DE,1231,operating,Accelerated filer,2
 802481,PILGRIMS PRIDE CORP,2015,Poultry Slaughtering and Processing,04 Manufacturing,United States,DE,1227,operating,Large accelerated filer,2
 803164,CHOICEONE FINANCIAL SERVICES INC,6022,State Commercial Banks,02 Finance,United States,MI,1231,operating,Accelerated filer,2
@@ -905,7 +901,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 874499,GULFPORT ENERGY CORP,1311,Crude Petroleum & Natural Gas,01 Energy & Transportation,United States,,1231,operating,Large accelerated filer,2
 874501,OCTAVE SPECIALTY GROUP INC,6351,Surety Insurance,02 Finance,United States,DE,1231,operating,Accelerated filer,2
 874716,IDEXX LABORATORIES INC /DE,2835,In Vitro & In Vivo Diagnostic Substances,03 Life Sciences,United States,DE,1231,operating,Large accelerated filer,2
-874761,AES CORP,4991,Cogeneration Services & Small Power Producers,01 Energy & Transportation,United States,DE,1231,operating,Large accelerated filer,2
 874766,"HARTFORD INSURANCE GROUP, INC.",6331,"Fire, Marine & Casualty Insurance",02 Finance,United States,DE,1231,operating,Large accelerated filer,2
 874866,CORVEL CORP,6411,"Insurance Agents, Brokers & Service",02 Finance,United States,DE,0331,operating,Large accelerated filer,2
 875045,BIOGEN INC.,2836,"Biological Products, (No Diagnostic Substances)",03 Life Sciences,United States,DE,1231,operating,Large accelerated filer,2
@@ -1466,7 +1461,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1056696,MANHATTAN ASSOCIATES INC,7372,Services-Prepackaged Software,06 Technology,United States,GA,1231,operating,Large accelerated filer,2
 1056903,AMERICAN STATES WATER CO,4941,Water Supply,01 Energy & Transportation,United States,CA,1231,operating,Large accelerated filer,2
 1056943,PEOPLES FINANCIAL SERVICES CORP.,6021,National Commercial Banks,02 Finance,United States,PA,1231,operating,Accelerated filer,2
-1057060,MARINEMAX INC,5531,Retail-Auto & Home Supply Stores,07 Trade & Services,United States,DE,0930,operating,Accelerated filer,2
 1057352,"COSTAR GROUP, INC.",7389,"Services-Business Services, NEC",07 Trade & Services,United States,DE,1231,operating,Large accelerated filer,2
 1057379,"HACKETT GROUP, INC.",8742,Services-Management Consulting Services,07 Trade & Services,United States,FL,1226,operating,Accelerated filer,2
 1057706,FIRST BANCORP /PR/,6022,State Commercial Banks,02 Finance,United States,PR,1231,operating,Large accelerated filer,2
@@ -1795,7 +1789,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1173204,Cineverse Corp.,7841,Services-Video Tape Rental,07 Trade & Services,United States,DE,0331,operating,Non-accelerated filer<br>Smaller reporting company,2
 1173313,"ABVC BIOPHARMA, INC.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,NV,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1173382,CAE INC,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",04 Manufacturing,"Quebec, Canada",,,other,,2
-1173420,NOVAGOLD RESOURCES INC,1040,Gold and Silver Ores,01 Energy & Transportation,United States,A1,1130,operating,Large accelerated filer,2
 1173489,CEVA INC,7370,"Services-Computer Programming, Data Processing, Etc.",06 Technology,United States,DE,1231,operating,Accelerated filer,2
 1173514,"HYSTER-YALE, INC.",3537,"Industrial Trucks, Tractors, Trailors & Stackers",06 Technology,United States,DE,1231,operating,Accelerated filer,2
 1173643,TRX GOLD Corp,1040,Gold and Silver Ores,01 Energy & Transportation,"Ontario, Canada",A0,0831,other,Accelerated filer,2
@@ -2668,7 +2661,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1527590,Ready Capital Corp,6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,MD,1231,operating,Large accelerated filer,2
 1527636,Autohome Inc.,7374,Services-Computer Processing & Data Preparation,06 Technology,China,,,other,Large accelerated filer,2
 1527702,iQSTEL Inc,4813,Telephone Communications (No Radiotelephone),06 Technology,United States,NV,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
-1527753,"Personalis, Inc.",8071,Services-Medical Laboratories,08 Industrial Applications and Services,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1527762,Chaince Digital Holdings Inc.,6199,Finance Services,09 Crypto Assets,United States,,,operating,Non-accelerated filer<br>Smaller reporting company,2
 1528115,"Annexon, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1528287,NeuroPace Inc,3841,Surgical & Medical Instruments & Apparatus,08 Industrial Applications and Services,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
@@ -3889,7 +3881,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1805526,DeFi Development Corp.,6199,Finance Services,09 Crypto Assets,United States,NV,1231,operating,<br>Emerging growth company,2
 1805594,Jowell Global Ltd.,5960,Retail-Nonstore Retailers,07 Trade & Services,China,E9,1231,other,Non-accelerated filer<br>Emerging growth company,2
 1805651,"MARKETWISE, INC.",7372,Services-Prepackaged Software,06 Technology,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
-1805833,"System1, Inc.",7370,"Services-Computer Programming, Data Processing, Etc.",06 Technology,United States,,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1806310,"Taysha Gene Therapies, Inc.",2836,"Biological Products, (No Diagnostic Substances)",03 Life Sciences,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1806347,Westrock Coffee Co,2080,Beverages,04 Manufacturing,United States,DE,1231,operating,<br>Emerging growth company,2
 1806524,Lion Group Holding Ltd,6211,"Security Brokers, Dealers & Flotation Companies",09 Crypto Assets,Singapore,E9,1231,other,Non-accelerated filer,2
