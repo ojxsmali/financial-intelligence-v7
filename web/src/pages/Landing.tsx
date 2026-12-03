@@ -192,7 +192,7 @@ export function Landing() {
           <div className="tape-track">{[0, 1].map(k => <span key={k}>Audited figures <em>plainly told</em> ✦ Straight from SEC EDGAR ✦ Every number has a source ✦&nbsp;</span>)}</div>
         </div>
         <div className="bar-inner land-foot-inner">
-          <p className="credit">Designed &amp; built by <a href="https://github.com/ojxsmali" target="_blank" rel="noopener noreferrer">Ojas Mali</a></p>
+          <p className="credit">Designed &amp; built by <a href="https://ojasmali.in" target="_blank" rel="noopener noreferrer">Ojas Mali</a></p>
           <p>Data: SEC EDGAR XBRL Company Facts and the Nasdaq Trader symbol directory. Reported annual statements — not real-time market data and not investment advice.</p>
           <p className="footer-links"><Link to="/brand">Brand kit</Link><a href="https://github.com/ojxsmali/financial-intelligence-v7" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
         </div>

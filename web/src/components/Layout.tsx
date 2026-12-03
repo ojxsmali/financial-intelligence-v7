@@ -13,7 +13,7 @@ import { Segmented } from './ui'
 
 const MAIN_NAV = NAV.filter(n => n.to !== '/brand')
 
-export const AUTHOR = { name: 'Ojas Mali', url: 'https://github.com/ojxsmali' }
+export const AUTHOR = { name: 'Ojas Mali', url: 'https://ojasmali.in' }
 
 const UNITS: { id: Unit; label: string }[] = [
   { id: 'auto', label: 'Auto' }, { id: 'M', label: 'M' }, { id: 'B', label: 'B' }, { id: 'T', label: 'T' },

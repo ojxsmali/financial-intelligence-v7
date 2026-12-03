@@ -2,7 +2,7 @@
 
 **SEC-sourced fundamentals for every US-listed company: transparent analytics and a free-tier Gemini research assistant.**
 
-*Designed & built by [Ojas Mali](https://github.com/ojxsmali).*
+*Designed & built by [Ojas Mali](https://ojasmali.in).*
 
 **Live web app → <https://financial-intelligence-v7.vercel.app>**
 
@@ -281,7 +281,7 @@ The full pre-redesign review is in [docs/REVIEW.md](docs/REVIEW.md).
 - **Responsive & accessible.** Layout reflows to one column on phones; a scrollable page row keeps all pages one tap away on mobile (Streamlit folds its top nav into the drawer). Tables use row/column headers and scroll inside their own region; focus rings are visible; `prefers-reduced-motion` disables the skeleton pulse.
 - **Trade-off.** Streamlit still owns widget internals and reruns, so a few rules target its `data-testid` hooks; Streamlit is pinned `<2.0` for that reason.
 
-Designed & built by [Ojas Mali](https://github.com/ojxsmali).
+Designed & built by [Ojas Mali](https://ojasmali.in).
 
 ---
 
