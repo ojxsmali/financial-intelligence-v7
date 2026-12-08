@@ -30,7 +30,8 @@ function GuestProbe() {
     <>
       <p data-testid="mode">{mode}</p>
       <p data-testid="watch">{watchlist.join(',')}</p>
-      <button onClick={enterGuest}>guest</button>
+      <button onClick={() => enterGuest()}>guest</button>
+      <button onClick={() => enterGuest('blank')}>blank</button>
       <button onClick={() => toggleWatch('TSLA')}>watch</button>
     </>
   )
@@ -38,7 +39,7 @@ function GuestProbe() {
 
 describe('guest mode', () => {
   afterEach(() => { sessionStorage.clear(); localStorage.clear() })
-  it('starts with sample companies and never writes to localStorage', () => {
+  it('starts with sample companies and never writes to browser storage', () => {
     render(
       <QueryClientProvider client={new QueryClient()}>
         <MemoryRouter><AuthProvider><SettingsProvider><Routes><Route path="*" element={<GuestProbe />} /></Routes></SettingsProvider></AuthProvider></MemoryRouter>
@@ -50,7 +51,17 @@ describe('guest mode', () => {
     expect(screen.getByTestId('watch').textContent).toBe('AAPL,MSFT,NVDA')
     act(() => screen.getByText('watch').click())
     expect(screen.getByTestId('watch').textContent).toContain('TSLA')
-    expect(sessionStorage.getItem('fip.g.watchlist')).toContain('TSLA')
+    expect(Object.keys(sessionStorage)).toEqual([])
     expect(Object.keys(localStorage)).toEqual([])
+  })
+  it('"Start from zero" opens with an empty watchlist', () => {
+    render(
+      <QueryClientProvider client={new QueryClient()}>
+        <MemoryRouter><AuthProvider><SettingsProvider><Routes><Route path="*" element={<GuestProbe />} /></Routes></SettingsProvider></AuthProvider></MemoryRouter>
+      </QueryClientProvider>,
+    )
+    act(() => screen.getByText('blank').click())
+    expect(screen.getByTestId('mode').textContent).toBe('guest')
+    expect(screen.getByTestId('watch').textContent).toBe('')
   })
 })

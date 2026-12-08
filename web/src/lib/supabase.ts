@@ -8,7 +8,9 @@ import type { SupabaseClient } from '@supabase/supabase-js'
 const URL = import.meta.env.VITE_SUPABASE_URL as string | undefined
 const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
 
-export const accountsEnabled = Boolean(URL && KEY)
+/** Accounts are paused ("Accounts coming soon"): guests only. Set to true with working keys to switch them back on. */
+export const ACCOUNTS_ENABLED = false
+export const accountsEnabled = ACCOUNTS_ENABLED && Boolean(URL && KEY)
 
 let client: Promise<SupabaseClient> | null = null
 export function getSupabase(): Promise<SupabaseClient> | null {

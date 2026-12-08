@@ -2,10 +2,12 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import { accountsEnabled, getSupabase } from './supabase'
 
 /**
- * How the visitor entered: not yet ('none' → the landing page), as a guest (sample data, kept only for this
+ * How the visitor entered: not yet ('none' → the landing page), as a guest (sample companies or a blank start, kept in memory only for this
  * tab in sessionStorage, never sent anywhere) or signed in with a Supabase account (settings sync to their row).
  */
 export type Mode = 'none' | 'guest' | 'user'
+/** 'sample' = sample watchlist and comparison; 'blank' = starts from zero. */
+export type GuestKind = 'sample' | 'blank'
 export type AuthUser = { id: string; email: string }
 
 type Auth = {
@@ -13,17 +15,16 @@ type Auth = {
   mode: Mode
   user: AuthUser | null
   accountsEnabled: boolean
-  enterGuest: () => void
+  guestKind: GuestKind | null
+  enterGuest: (kind?: GuestKind) => void
   leaveGuest: () => void
   signIn: (email: string, password: string) => Promise<void>
   signUp: (email: string, password: string) => Promise<'signed-in' | 'confirm-email'>
   signOut: () => Promise<void>
 }
 
-const GUEST_KEY = 'fip.guest'
 const Ctx = createContext<Auth | null>(null)
 
-const isGuest = () => { try { return sessionStorage.getItem(GUEST_KEY) === '1' } catch { return false } }
 
 /** Visitor-safe wording for Supabase auth errors. */
 export function authMessage(error: unknown): string {
@@ -39,7 +40,8 @@ export function authMessage(error: unknown): string {
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<AuthUser | null>(null)
-  const [guest, setGuest] = useState(isGuest)
+  // Guest sessions live in memory only: a reload ends them.
+  const [guest, setGuest] = useState<GuestKind | null>(null)
   const [ready, setReady] = useState(!accountsEnabled)
 
   useEffect(() => {
@@ -62,13 +64,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return () => { alive = false; unsub?.() }
   }, [])
 
-  const enterGuest = useCallback(() => {
-    try { sessionStorage.setItem(GUEST_KEY, '1') } catch { /* storage blocked: guest lasts until reload */ }
-    setGuest(true)
+  const enterGuest = useCallback((kind?: GuestKind) => {
+    setGuest(kind === 'blank' ? 'blank' : 'sample')
   }, [])
   const leaveGuest = useCallback(() => {
-    try { sessionStorage.removeItem(GUEST_KEY) } catch { /* nothing to clear */ }
-    setGuest(false)
+    setGuest(null)
   }, [])
 
   const signIn = useCallback(async (email: string, password: string) => {
@@ -93,8 +93,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, [])
 
   const mode: Mode = user ? 'user' : guest ? 'guest' : 'none'
-  const value = useMemo(() => ({ ready, mode, user, accountsEnabled, enterGuest, leaveGuest, signIn, signUp, signOut }),
-    [ready, mode, user, enterGuest, leaveGuest, signIn, signUp, signOut])
+  const guestKind = user ? null : guest
+  const value = useMemo(() => ({ ready, mode, user, accountsEnabled, guestKind, enterGuest, leaveGuest, signIn, signUp, signOut }),
+    [ready, mode, user, guestKind, enterGuest, leaveGuest, signIn, signUp, signOut])
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>
 }
 

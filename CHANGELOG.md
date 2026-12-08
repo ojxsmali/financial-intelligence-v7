@@ -1,5 +1,12 @@
 # Changelog
 
+## 7.9.1 — 2026-12-08 · Accounts coming soon
+
+- Accounts are paused (`ACCOUNTS_ENABLED = false` in `web/src/lib/supabase.ts`): the landing page, menu and banner say "Accounts coming soon", and `/login` / `/signup` show a coming-soon card instead of the form.
+- Two ways in: *Try with sample companies* or *Start from zero* (empty watchlist and comparison).
+- Guest sessions are now held in memory only — nothing is written to browser storage, and a reload clears them. The banner and the watchlist page say so.
+- Landing, entry, log-in, guest and menu screenshots refreshed.
+
 ## 7.9.0 — 2026-11-27 · Landing page and three ways in
 
 - The site now opens on a 3D landing page (Apple's audited revenue as a skyline you can turn and tap) with Create account, Log in and Continue as guest, in the hero and again under "How it works". The Overview moved to `/overview`; deep links send first-time visitors to the landing page and on to the page they asked for.

@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { api, getContact, setContact } from '../lib/api'
 import { useAuth } from '../lib/auth'
+import { accountsEnabled } from '../lib/supabase'
 import type { Unit } from '../lib/format'
 import { useSettings, YEAR_OPTIONS } from '../lib/settings'
 import { NAV } from '../lib/nav'
@@ -98,7 +99,7 @@ export function Layout({ children }: { children: ReactNode }) {
               ))}
             </ol>
             <div className="menu-acct">
-              {mode === 'guest' && <><Link className="btn bone" to="/signup" onClick={() => setMenu(false)}>Create account</Link><Link className="btn ghost-bone" to="/login" onClick={() => setMenu(false)}>Log in</Link></>}
+              {mode === 'guest' && accountsEnabled && <><Link className="btn bone" to="/signup" onClick={() => setMenu(false)}>Create account</Link><Link className="btn ghost-bone" to="/login" onClick={() => setMenu(false)}>Log in</Link></>}
               {mode !== 'none' && <button type="button" className="btn ghost-bone" onClick={() => { setMenu(false); void leave() }}>{mode === 'user' ? `Sign out${user ? ` (${user.email})` : ''}` : 'Exit guest mode'}</button>}
             </div>
             <p className="menu-foot">Designed &amp; built by {AUTHOR.name} · SEC EDGAR data, not advice</p>
@@ -142,11 +143,13 @@ export function Layout({ children }: { children: ReactNode }) {
       {mode === 'guest' && (
         <div className="guest-banner" role="status">
           <div className="bar-inner guest-inner">
-            <p><b>Guest mode</b> — nothing is saved. Create an account to keep your work.</p>
-            <div className="guest-actions">
-              <Link className="btn sm bone" to="/signup">Create account</Link>
-              <Link className="btn sm ghost-bone" to="/login">Log in</Link>
-            </div>
+            {accountsEnabled ? <>
+              <p><b>Guest mode</b> — nothing is saved. Create an account to keep your work.</p>
+              <div className="guest-actions">
+                <Link className="btn sm bone" to="/signup">Create account</Link>
+                <Link className="btn sm ghost-bone" to="/login">Log in</Link>
+              </div>
+            </> : <p><b>Guest mode</b> — your work isn’t saved: a reload clears it. Accounts coming soon.</p>}
           </div>
         </div>
       )}

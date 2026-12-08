@@ -6,7 +6,8 @@ import { useCompany } from '../components/Company'
 import { LogoMark, Wordmark } from '../components/Logo'
 import { Skyline3D } from '../components/three/Scene3D'
 import { api } from '../lib/api'
-import { useAuth } from '../lib/auth'
+import { useAuth, type GuestKind } from '../lib/auth'
+import { accountsEnabled } from '../lib/supabase'
 import { formatMoney } from '../lib/format'
 
 const SHOWCASE = 'AAPL'
@@ -18,12 +19,12 @@ export function safeNext(search: string) {
   return next.startsWith('/') && !next.startsWith('//') && !next.startsWith('/\\') && next !== '/' ? next : '/overview'
 }
 
-/** The three ways in. Rendered in the hero and again under "How it works". */
+/** The ways in (three with accounts; two while accounts are paused). Rendered in the hero and again under "How it works". */
 export function EntryActions({ variant, next }: { variant: 'hero' | 'cards'; next: string }) {
   const { mode, enterGuest } = useAuth()
   const navigate = useNavigate()
   const q = next === '/overview' ? '' : `?next=${encodeURIComponent(next)}`
-  const guest = () => { enterGuest(); navigate(next) }
+  const guest = (kind: GuestKind = 'sample') => { enterGuest(kind); navigate(next) }
 
   if (mode === 'user') {
     return (
@@ -32,12 +33,41 @@ export function EntryActions({ variant, next }: { variant: 'hero' | 'cards'; nex
       </div>
     )
   }
+  if (!accountsEnabled) {
+    if (variant === 'hero') {
+      return (
+        <div className="entry hero">
+          <button type="button" className="btn entry-btn primary-bone" onClick={() => guest('sample')}>
+            Try with sample companies <span aria-hidden="true">→</span>
+          </button>
+          <button type="button" className="btn entry-btn ghost-bone" onClick={() => guest('blank')}>Start from zero</button>
+          <p className="entry-soon"><b>Accounts coming soon.</b> Your work isn’t saved yet: it lasts while this tab is open, and a reload clears it.</p>
+        </div>
+      )
+    }
+    const choices = [
+      { k: 'Try with sample companies', d: 'One click, no form. The full app with a sample watchlist and comparison. Nothing is saved: a reload clears it.', kind: 'sample' as const, cls: 'cobalt' },
+      { k: 'Start from zero', d: 'An empty watchlist and comparison to build your own. Accounts are coming soon, so for now it lasts while this tab is open.', kind: 'blank' as const, cls: 'ink' },
+    ]
+    return (
+      <ul className="entry cards two">
+        {choices.map((c, i) => (
+          <motion.li key={c.k} initial={{ y: 40, rotate: i === 0 ? -2 : 2 }} whileInView={{ y: 0, rotate: 0 }} viewport={{ once: true }}
+            transition={{ ...SPRING, delay: i * 0.06 }}>
+            <motion.div whileHover={{ y: -8 }} whileTap={{ scale: 0.96 }} transition={{ type: 'spring', stiffness: 420, damping: 18 }}>
+              <button type="button" className={`entry-card ${c.cls}`} onClick={() => guest(c.kind)}><b>{c.k}</b><span>{c.d}</span><i aria-hidden="true">→</i></button>
+            </motion.div>
+          </motion.li>
+        ))}
+      </ul>
+    )
+  }
   if (variant === 'hero') {
     return (
       <div className="entry hero">
         <Link className="btn entry-btn primary-bone" to={`/signup${q}`}>Create account</Link>
         <Link className="btn entry-btn ghost-bone" to={`/login${q}`}>Log in</Link>
-        <button type="button" className="btn entry-btn ink" onClick={guest}>
+        <button type="button" className="btn entry-btn ink" onClick={() => guest()}>
           Continue as guest <span aria-hidden="true">→</span>
         </button>
       </div>
@@ -59,7 +89,7 @@ export function EntryActions({ variant, next }: { variant: 'hero' | 'cards'; nex
             </motion.div>
           ) : (
             <motion.div whileHover={{ y: -8 }} whileTap={{ scale: 0.96 }} transition={{ type: 'spring', stiffness: 420, damping: 18 }}>
-              <button type="button" className={`entry-card ${c.cls}`} onClick={guest}><b>{c.k}</b><span>{c.d}</span><i aria-hidden="true">→</i></button>
+              <button type="button" className={`entry-card ${c.cls}`} onClick={() => guest()}><b>{c.k}</b><span>{c.d}</span><i aria-hidden="true">→</i></button>
             </motion.div>
           )}
         </motion.li>
@@ -119,7 +149,7 @@ export function Landing() {
         <div className="bar-inner land-bar-inner">
           <Link to="/" state={{ home: true }} className="brand" aria-label="Financial Intelligence — home page"><LogoMark /><Wordmark className="brand-name" /></Link>
           <nav className="land-nav" aria-label="Account">
-            {mode === 'user' ? <Link className="btn sm bone" to={next}>Open workspace</Link> : <>
+            {mode === 'user' ? <Link className="btn sm bone" to={next}>Open workspace</Link> : !accountsEnabled ? <span className="soon-pill">Accounts coming soon</span> : <>
               <Link className="btn sm ghost" to="/login">Log in</Link>
               <Link className="btn sm primary" to="/signup">Create account</Link>
             </>}
@@ -160,7 +190,7 @@ export function Landing() {
           <h2 id="how-title" className="land-h2">Three steps, <em>one source of truth.</em></h2>
           <ol className="steps">
             {[
-              ['Choose how to start', 'Create an account to keep your work, log in, or look around as a guest with sample companies.'],
+              ['Choose how to start', accountsEnabled ? 'Create an account to keep your work, log in, or look around as a guest with sample companies.' : 'Look around with sample companies, or start from zero. Accounts are coming soon; until then nothing is saved.'],
               ['Open any company', 'Search 13,000+ listings. Each one opens on its audited history: drag the 3D skyline, switch the figure, read the year.'],
               ['Rank, compare, follow', 'Screen thousands of filers, line companies up side by side, and follow new SEC filings explained in plain English.'],
             ].map(([h, d], i) => (

@@ -44,24 +44,22 @@ export function AuthPage({ kind }: { kind: 'login' | 'signup' }) {
       setBusy(false)
     }
   }
-  const guest = () => { enterGuest(); navigate(next) }
+  const guest = (kind: 'sample' | 'blank' = 'sample') => { enterGuest(kind); navigate(next) }
 
   return (
     <div className="auth">
       <Link to="/" state={{ home: true }} className="brand auth-brand" aria-label="Financial Intelligence — home page"><LogoMark /><Wordmark className="brand-name" /></Link>
       <motion.main className="auth-card" initial={{ y: 30, rotate: -1.5, opacity: 0 }} animate={{ y: 0, rotate: 0, opacity: 1 }}
         transition={{ type: 'spring', stiffness: 240, damping: 20 }}>
-        <p className="eyebrow">{signup ? 'Create account' : 'Log in'}</p>
-        <h1>{signup ? <>Keep your <em>research.</em></> : <>Welcome <em>back.</em></>}</h1>
-        <p className="auth-sub">{signup
+        <p className="eyebrow">{!accountsEnabled ? 'Accounts' : signup ? 'Create account' : 'Log in'}</p>
+        <h1>{!accountsEnabled ? <>Coming <em>soon.</em></> : signup ? <>Keep your <em>research.</em></> : <>Welcome <em>back.</em></>}</h1>
+        <p className="auth-sub">{!accountsEnabled
+          ? 'Sign-up and log-in are switched off for now. You can still use the whole app as a guest.'
+          : signup
           ? 'Your watchlist, comparisons and display settings are saved to your account and follow you to any device.'
           : 'Your watchlist and comparisons are waiting where you left them.'}</p>
 
-        {!accountsEnabled && (
-          <div className="notice info" role="status"><b>Note:</b> Accounts aren’t switched on for this deployment yet. Everything works as a guest in the meantime.</div>
-        )}
-
-        {sent ? (
+        {!accountsEnabled ? null : sent ? (
           <div className="auth-sent" role="status">
             <b>Check your inbox.</b>
             <p>We sent a confirmation link to <span className="mono">{email.trim()}</span>. Open it on this device to finish creating your account.</p>
@@ -85,15 +83,20 @@ export function AuthPage({ kind }: { kind: 'login' | 'signup' }) {
           </form>
         )}
 
-        <div className="auth-or"><span>or</span></div>
-        <motion.button type="button" className="btn auth-guest" onClick={guest} whileTap={{ scale: 0.95 }}>
-          Continue as guest <span aria-hidden="true">→</span>
+        {accountsEnabled && <div className="auth-or"><span>or</span></div>}
+        <motion.button type="button" className="btn auth-guest" onClick={() => guest('sample')} whileTap={{ scale: 0.95 }}>
+          {accountsEnabled ? 'Continue as guest' : 'Try with sample companies'} <span aria-hidden="true">→</span>
         </motion.button>
-        <p className="auth-fine">Guest mode opens the full app with sample companies. Nothing is saved.</p>
+        {!accountsEnabled && (
+          <motion.button type="button" className="btn auth-guest" onClick={() => guest('blank')} whileTap={{ scale: 0.95 }}>
+            Start from zero <span aria-hidden="true">→</span>
+          </motion.button>
+        )}
+        <p className="auth-fine">{accountsEnabled ? 'Guest mode opens the full app with sample companies. Nothing is saved.' : 'Both open the full app. Nothing is saved: a reload clears it.'}</p>
 
-        <p className="auth-switch">{signup
+        {accountsEnabled && <p className="auth-switch">{signup
           ? <>Already have an account? <Link to={`/login${q}`}>Log in</Link></>
-          : <>New here? <Link to={`/signup${q}`}>Create an account</Link></>}</p>
+          : <>New here? <Link to={`/signup${q}`}>Create an account</Link></>}</p>}
       </motion.main>
     </div>
   )

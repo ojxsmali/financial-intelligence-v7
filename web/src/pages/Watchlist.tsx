@@ -5,9 +5,11 @@ import { CompanyPicker } from '../components/CompanyPicker'
 import { FilingsList, niceDate } from '../components/Panels'
 import { EmptyState, ErrorState, PageHeader, Skeleton } from '../components/ui'
 import { api } from '../lib/api'
+import { useAuth } from '../lib/auth'
 import { MAX_WATCH, useSettings } from '../lib/settings'
 
 export function Watchlist() {
+  const { mode } = useAuth()
   const { watchlist, toggleWatch, lastSeen, markSeen, notify, setSymbol } = useSettings()
   const q = useQuery({
     queryKey: ['watchlist', watchlist.join(',')], queryFn: () => api.watchlist(watchlist),
@@ -36,7 +38,7 @@ export function Watchlist() {
   return (
     <>
       <PageHeader eyebrow="Watchlist" title="What’s new at the companies" accent="you follow."
-        sub="Every filing a company makes with the SEC — results, annual and quarterly reports, executive changes, deals, warnings — explained in plain English and updated automatically. Your list is saved in this browser." />
+        sub={`Every filing a company makes with the SEC — results, annual and quarterly reports, executive changes, deals, warnings — explained in plain English and updated automatically. ${mode === 'guest' ? 'As a guest your list isn’t saved: a reload clears it.' : 'Your list is saved in this browser.'}`} />
       <div className="compare-pick">
         <ul className="pills-list" aria-label="Companies on your watchlist">
           {watchlist.map(s => (

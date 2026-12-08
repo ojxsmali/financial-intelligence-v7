@@ -6,7 +6,7 @@ import { loadRemoteSettings, saveRemoteSettings, type RemoteSettings } from './s
 
 // App-wide view settings. The selected company lives in the URL (?t=AAPL) so links are shareable.
 // Where the rest is kept depends on how the visitor entered:
-//  - guest: sessionStorage only (this tab), starting from sample values; nothing leaves the browser.
+//  - guest: memory only (a reload clears it), starting from sample values or from zero; nothing leaves the browser.
 //  - signed in: a per-user localStorage cache, synced to the user's own row in Supabase (RLS: owner only).
 // Storage access is wrapped: it can be unavailable (private mode, blocked cookies).
 
@@ -17,9 +17,14 @@ export const YEAR_OPTIONS = [3, 4, 5, 6, 7, 8, 10]
 export const MAX_WATCH = 15
 export const DEFAULT_WATCH = ['AAPL', 'MSFT', 'NVDA']
 
-type Store = { area: 'local' | 'session'; prefix: string }
+type Store = { area: 'local' | 'memory'; prefix: string; blank?: boolean }
 let store: Store = { area: 'local', prefix: 'fip.' }
-const area = () => (store.area === 'session' ? sessionStorage : localStorage)
+const memory = new Map<string, string>()
+const memoryArea = {
+  getItem: (k: string) => memory.get(k) ?? null,
+  setItem: (k: string, v: string) => void memory.set(k, v),
+}
+const area = () => (store.area === 'memory' ? memoryArea : localStorage)
 
 function read<T>(key: string, fallback: T): T {
   try {
@@ -64,9 +69,12 @@ const Ctx = createContext<Settings | null>(null)
 
 /** Picks the storage for the current entry mode and remounts the settings when it changes (sign in / out). */
 export function SettingsProvider({ children }: { children: ReactNode }) {
-  const { mode, user } = useAuth()
-  const ns = mode === 'user' && user ? `u:${user.id}` : mode === 'guest' ? 'guest' : 'none'
-  store = mode === 'user' && user ? { area: 'local', prefix: `fip.u.${user.id}.` } : mode === 'guest' ? { area: 'session', prefix: 'fip.g.' } : { area: 'local', prefix: 'fip.' }
+  const { mode, user, guestKind } = useAuth()
+  const ns = mode === 'user' && user ? `u:${user.id}` : mode === 'guest' ? `guest:${guestKind}` : 'none'
+  if (mode !== 'guest') memory.clear() // leaving guest mode throws its workspace away
+  store = mode === 'user' && user ? { area: 'local', prefix: `fip.u.${user.id}.` }
+    : mode === 'guest' ? { area: 'memory', prefix: `fip.g.${guestKind}.`, blank: guestKind === 'blank' }
+    : { area: 'local', prefix: 'fip.' }
   return <SettingsState key={ns} userId={mode === 'user' ? user?.id : undefined}>{children}</SettingsState>
 }
 
@@ -77,9 +85,9 @@ function SettingsState({ children, userId }: { children: ReactNode; userId?: str
   const symbol = urlSymbol || storedSymbol
   const [unit, setUnitState] = useState<Unit>(() => read('fip.unit', 'auto'))
   const [years, setYearsState] = useState<number>(() => read('fip.years', 5))
-  const [compare, setCompareState] = useState<string[]>(() => read('fip.compare', DEFAULT_COMPARE))
+  const [compare, setCompareState] = useState<string[]>(() => read('fip.compare', store.blank ? [] : DEFAULT_COMPARE))
   const [toast, setToast] = useState('')
-  const [watchlist, setWatchlist] = useState<string[]>(() => read('fip.watchlist', DEFAULT_WATCH))
+  const [watchlist, setWatchlist] = useState<string[]>(() => read('fip.watchlist', store.blank ? [] : DEFAULT_WATCH))
   const [lastSeen, setLastSeen] = useState<Record<string, string>>(() => read('fip.lastSeen', {}))
 
   useEffect(() => { if (urlSymbol) { setStoredSymbol(urlSymbol); write('fip.symbol', urlSymbol) } }, [urlSymbol])
