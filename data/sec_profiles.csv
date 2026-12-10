@@ -1755,7 +1755,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1160864,BLACKROCK CORE BOND TRUST,,,,United States,DE,1031,other,,2
 1161125,BANK OF CHILE,6029,"Commercial Banks, NEC",02 Finance,Chile,,,other,Large accelerated filer,2
 1161728,MGE ENERGY INC,4900,"Electric, Gas & Sanitary Services",01 Energy & Transportation,United States,WI,1231,operating,Large accelerated filer,2
-1162194,STANDARD BIOTOOLS INC.,2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Accelerated filer,2
 1162896,Prairie Operating Co.,1311,Crude Petroleum & Natural Gas,01 Energy & Transportation,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1163165,CONOCOPHILLIPS,2911,Petroleum Refining,01 Energy & Transportation,United States,DE,1231,operating,Large accelerated filer,2
 1163370,NORTHRIM BANCORP INC,6035,"Savings Institution, Federally Chartered",02 Finance,United States,AK,1231,operating,Accelerated filer,2
@@ -4454,7 +4453,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1889123,"Fold Holdings, Inc.",6199,Finance Services,09 Crypto Assets,United States,DE,1231,operating,<br>Emerging growth company,2
 1889539,"Corebridge Financial, Inc.",6311,Life Insurance,02 Finance,United States,DE,1231,operating,Large accelerated filer,2
 1889823,DEFSEC Technologies Inc.,7372,Services-Prepackaged Software,06 Technology,"Ontario, Canada",A1,0930,other,Non-accelerated filer<br>Emerging growth company,2
-1890361,ASPAC III Acquisition Corp.,6770,Blank Checks,05 Real Estate & Construction,Hong Kong,D8,1231,operating,<br>Emerging growth company,2
 1891027,"MNTN, Inc.",7310,Services-Advertising,07 Trade & Services,United States,DE,1231,operating,<br>Emerging growth company,2
 1891101,BRC Inc.,2080,Beverages,04 Manufacturing,United States,DE,1231,operating,Accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 1891856,"GEN Restaurant Group, Inc.",5812,Retail-Eating  Places,07 Trade & Services,United States,DE,1231,operating,<br>Emerging growth company,2
@@ -5442,7 +5440,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2111838,Haymaker Acquisition Corp V,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 2111846,Game Your Game Inc.,7372,Services-Prepackaged Software,06 Technology,United States,DE,1231,operating,<br>Emerging growth company,2
 2111860,"Xtend AI Robotics, Inc.",3760,Guided Missiles & Space Vehicles & Parts,04 Manufacturing,United States,DE,1231,other,<br>Emerging growth company,2
-2112446,JATT II Acquisition Corp.,6770,Blank Checks,05 Real Estate & Construction,Cayman Islands,E9,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 2112457,Amanat Acquisition Corp.,6770,Blank Checks,05 Real Estate & Construction,Cayman Islands,E9,1231,operating,<br>Emerging growth company,2
 2113060,IQM Quantum Computers Oyj,7372,Services-Prepackaged Software,06 Technology,Finland,H9,1231,other,<br>Emerging growth company,2
 2113481,Osprey Acquisition Corp. III,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,<br>Emerging growth company,2
@@ -5508,8 +5505,10 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2139097,"TRex Bio, Inc.",2836,"Biological Products, (No Diagnostic Substances)",03 Life Sciences,United States,DE,1231,other,<br>Emerging growth company,2
 2139246,Viking Acquisition Corp. II,6770,Blank Checks,05 Real Estate & Construction,United States,DE,1231,operating,<br>Emerging growth company,2
 2140030,"Thunder Bridge Capital Partners V, Ltd.",6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
+2140859,Talawar Tx Inc.,2836,"Biological Products, (No Diagnostic Substances)",03 Life Sciences,United States,DE,1231,other,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 2141406,Accelevation Holdings Corp.,3620,Electrical Industrial Apparatus,04 Manufacturing,United States,DE,1231,other,,2
 2141616,Amaero Inc.,3390,Miscellaneous Primary Metal Products,04 Manufacturing,United States,DE,1231,other,,2
+2142627,BHAV Acquisition Corp II,6770,Blank Checks,05 Real Estate & Construction,Cayman Islands,E9,1231,other,<br>Emerging growth company,2
 2142855,"PBT Land & Minerals, Inc.",6792,Oil Royalty Traders,01 Energy & Transportation,United States,TX,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 2143673,Uranium Royalty Corp.,6221,Commodity Contracts Brokers & Dealers,09 Crypto Assets,United States,DE,0430,operating,<br>Emerging growth company,2
 2143850,"CITY THERAPEUTICS, INC.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,other,<br>Emerging growth company,2
