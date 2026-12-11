@@ -707,7 +707,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 792966,FARMERS & MERCHANTS BANCORP INC,6035,"Savings Institution, Federally Chartered",02 Finance,United States,OH,1231,operating,Accelerated filer,2
 792987,ASTEC INDUSTRIES INC,3531,Construction Machinery & Equip,06 Technology,United States,TN,1231,operating,Large accelerated filer,2
 793074,WERNER ENTERPRISES INC,4213,Trucking (No Local),01 Energy & Transportation,United States,NE,1231,operating,Large accelerated filer,2
-793524,RESEARCH FRONTIERS INC,6794,Patent Owners & Lessors,05 Real Estate & Construction,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 793628,CHINA NATURAL RESOURCES INC,1040,Gold and Silver Ores,01 Energy & Transportation,Hong Kong,D8,1231,operating,Non-accelerated filer,2
 793733,SKYWEST INC,4512,"Air Transportation, Scheduled",01 Energy & Transportation,United States,UT,1231,operating,Large accelerated filer,2
 793952,"HARLEY-DAVIDSON, INC.",3751,"Motorcycles, Bicycles & Parts",04 Manufacturing,United States,WI,1231,operating,Large accelerated filer,2
@@ -727,7 +726,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 798287,PAMT CORP,4213,Trucking (No Local),01 Energy & Transportation,United States,NV,1231,operating,Accelerated filer<br>Smaller reporting company,2
 798354,FISERV INC,7389,"Services-Business Services, NEC",07 Trade & Services,United States,WI,1231,operating,Large accelerated filer,2
 798359,CENTERSPACE,6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,ND,1231,operating,Large accelerated filer,2
-798528,ODYSSEY MARINE EXPLORATION INC,4400,Water Transportation,01 Energy & Transportation,United States,NV,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 798941,FIRST CITIZENS BANCSHARES INC /DE/,6022,State Commercial Banks,02 Finance,United States,DE,1231,operating,Large accelerated filer,2
 799165,DAWSON GEOPHYSICAL CO,1382,Oil & Gas Field Exploration Services,01 Energy & Transportation,United States,TX,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 799167,MARTEN TRANSPORT LTD,4213,Trucking (No Local),01 Energy & Transportation,United States,DE,1231,operating,Large accelerated filer,2
@@ -2177,7 +2175,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1379006,"NANOVIRICIDES, INC.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,0630,operating,Non-accelerated filer<br>Smaller reporting company,2
 1379041,"Employers Holdings, Inc.",6331,"Fire, Marine & Casualty Insurance",02 Finance,United States,NV,1231,operating,Large accelerated filer,2
 1379785,"Barings BDC, Inc.",,,,United States,NC,1231,operating,Large accelerated filer,2
-1380106,"RAPID MICRO BIOSYSTEMS, INC.",3826,Laboratory Analytical Instruments,08 Industrial Applications and Services,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 1381197,"Interactive Brokers Group, Inc.",6211,"Security Brokers, Dealers & Flotation Companies",09 Crypto Assets,United States,DE,1231,operating,Large accelerated filer,2
 1381640,Melco Resorts & Entertainment LTD,7011,Hotels & Motels,05 Real Estate & Construction,Hong Kong,E9,1231,other,Large accelerated filer,2
 1381668,TFS Financial CORP,6035,"Savings Institution, Federally Chartered",02 Finance,United States,DE,0930,operating,Large accelerated filer,2
@@ -3923,7 +3920,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1813814,"Definium Therapeutics, Inc.",2833,Medicinal Chemicals & Botanical Products,03 Life Sciences,United States,A1,1231,operating,<br>Emerging growth company,2
 1814067,Lixiang Education Holding Co. Ltd.,8200,Services-Educational Services,07 Trade & Services,China,,,other,Non-accelerated filer,2
 1814114,"Orchestra BioMed Holdings, Inc.",3841,Surgical & Medical Instruments & Apparatus,08 Industrial Applications and Services,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
-1814215,"Nuburu, Inc.",3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",04 Manufacturing,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1814287,"Abacus Global Management, Inc.",6282,Investment Advice,02 Finance,United States,DE,1231,operating,Accelerated filer<br>Smaller reporting company,2
 1814423,iHuman Inc.,8200,Services-Educational Services,07 Trade & Services,China,E9,1231,other,Non-accelerated filer,2
 1814963,Intelligent Living Application Group Inc.,2540,"Partitions, Shelvg, Lockers, & of fice & Store Fixtures",04 Manufacturing,Hong Kong,K3,1231,other,Non-accelerated filer<br>Emerging growth company,2
@@ -4632,6 +4628,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1947016,"Starfighters Space, Inc.",4512,"Air Transportation, Scheduled",01 Energy & Transportation,United States,DE,1231,operating,<br>Emerging growth company,2
 1947210,"High Roller Technologies, Inc.",7900,Services-Amusement & Recreation Services,07 Trade & Services,United States,DE,1231,operating,<br>Emerging growth company,2
 1947244,U.S. GoldMining Inc.,1040,Gold and Silver Ores,01 Energy & Transportation,"British Columbia, Canada",NV,1231,operating,<br>Emerging growth company,2
+1947463,"National Capital Bancorp, Inc.",6022,State Commercial Banks,02 Finance,United States,VA,1231,operating,<br>Emerging growth company,2
 1948099,Mingteng International Corp Inc.,3442,"Metal Doors, Sash, Frames, Moldings & Trim",04 Manufacturing,China,,1231,other,<br>Emerging growth company,2
 1948294,CL Workshop Group Ltd,2400,Lumber & Wood Products (No Furniture),04 Manufacturing,Macau,D8,1231,other,Accelerated filer<br>Emerging growth company,2
 1948436,J-Long Group Ltd,5600,Retail-Apparel & Accessory Stores,07 Trade & Services,Hong Kong,E9,,other,Non-accelerated filer<br>Emerging growth company,2
@@ -4846,7 +4843,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2000775,Black Hawk Acquisition Corp,2836,"Biological Products, (No Diagnostic Substances)",03 Life Sciences,United States,,1130,operating,<br>Emerging growth company,2
 2001184,"PACS Group, Inc.",8051,Services-Skilled Nursing Care Facilities,08 Industrial Applications and Services,United States,DE,1231,operating,Accelerated filer,2
 2001288,PN Smart Energy Ltd,5045,Wholesale-Computers & Peripheral Equipment & Software,07 Trade & Services,China,,,other,Non-accelerated filer<br>Emerging growth company,2
-2001557,"Innventure, Inc.",6770,Blank Checks,05 Real Estate & Construction,United States,DE,1231,operating,<br>Emerging growth company,2
 2001699,Helport AI Ltd,7372,Services-Prepackaged Software,06 Technology,Singapore,,,other,Non-accelerated filer<br>Emerging growth company,2
 2001794,Concorde International Group Ltd.,7381,"Services-Detective, Guard & Armored Car Services",07 Trade & Services,Singapore,D8,1231,other,Non-accelerated filer<br>Emerging growth company,2
 2002045,GCL Global Holdings Ltd,7372,Services-Prepackaged Software,06 Technology,Singapore,,,other,Accelerated filer<br>Emerging growth company,2
@@ -4951,7 +4947,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2023676,Launch Two Acquisition Corp.,3443,Fabricated Plate Work (Boiler Shops),04 Manufacturing,United States,E9,1231,operating,<br>Emerging growth company,2
 2023730,"Hadron Energy, Inc.",4911,Electric Services,01 Energy & Transportation,United States,DE,1231,operating,<br>Emerging growth company,2
 2023796,Fitness Champs Holdings Ltd,7990,Services-Miscellaneous Amusement & Recreation,07 Trade & Services,Singapore,U0,1231,other,Non-accelerated filer<br>Emerging growth company,2
-2024114,GrowHub Ltd,7374,Services-Computer Processing & Data Preparation,06 Technology,Singapore,,,other,Non-accelerated filer<br>Emerging growth company,2
 2024203,Cayson Acquisition Corp,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,<br>Emerging growth company,2
 2024218,Summit Midstream Corp,4922,Natural Gas Transmission,01 Energy & Transportation,United States,DE,1231,operating,Accelerated filer,2
 2024258,PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd,3823,"Industrial Instruments For Measurement, Display, and Control",08 Industrial Applications and Services,Singapore,U0,0430,other,Non-accelerated filer<br>Emerging growth company,2
@@ -4971,7 +4966,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2026353,"Aether Holdings, Inc.",7372,Services-Prepackaged Software,06 Technology,United States,DE,0930,operating,<br>Emerging growth company,2
 2026478,Newsmax Inc.,4833,Television Broadcasting Stations,06 Technology,United States,FL,,operating,Non-accelerated filer<br>Emerging growth company,2
 2026514,Namib Minerals,1040,Gold and Silver Ores,01 Energy & Transportation,Cayman Islands,E9,1231,other,Non-accelerated filer<br>Emerging growth company,2
-2026767,Calisa Acquisition Corp,7374,Services-Computer Processing & Data Preparation,06 Technology,United States,E9,1231,operating,<br>Emerging growth company,2
 2027160,Vantage Corp (Singapore),4731,Arrangement of  Transportation of  Freight & Cargo,01 Energy & Transportation,Singapore,,,other,Non-accelerated filer<br>Emerging growth company,2
 2027265,MASTERBEEF GROUP,5812,Retail-Eating  Places,07 Trade & Services,Hong Kong,K3,1231,other,Non-accelerated filer<br>Emerging growth company,2
 2027317,Curbline Properties Corp.,6500,Real Estate,05 Real Estate & Construction,United States,MD,1231,operating,Large accelerated filer,2

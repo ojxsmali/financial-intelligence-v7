@@ -71,7 +71,7 @@ ACRS,ACRS,"Aclaris Therapeutics, Inc.","Aclaris Therapeutics, Inc. - Common Stoc
 ACRV,ACRV,"Acrivon Therapeutics, Inc.","Acrivon Therapeutics, Inc. - Common Stock",Nasdaq,Nasdaq Global Market,Common stock,True,1781174,"Acrivon Therapeutics, Inc.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
 ACT,ACT,"Enact Holdings, Inc.","Enact Holdings, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,1823529,"Enact Holdings, Inc.",6411,"Insurance Agents, Brokers & Service",Financials,United States,1231,Normal,Nasdaq Trader
 ACTG,ACTG,Acacia Research Corporation,Acacia Research Corporation - Common Stock,Nasdaq,Nasdaq Global Select,Common stock,True,934549,ACACIA RESEARCH CORP,6794,Patent Owners & Lessors,Financials,United States,1231,Normal,Nasdaq Trader
-ACTU,ACTU,"Actuate Therapeutics, Inc.","Actuate Therapeutics, Inc. - Common stock",Nasdaq,Nasdaq Global Market,Common stock,True,1652935,"ACTUATE THERAPEUTICS, INC.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Deficient,Nasdaq Trader
+ACTU,ACTU,"Actuate Therapeutics, Inc.","Actuate Therapeutics, Inc. - Common stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1652935,"ACTUATE THERAPEUTICS, INC.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Deficient,Nasdaq Trader
 ACU,ACU,Acme United Corporation.,Acme United Corporation. Common Stock,NYSE American,,Common stock,True,2098,ACME UNITED CORP,3420,"Cutlery, Handtools & General Hardware",Industrials,United States,1231,,Nasdaq Trader
 ACXP,ACXP,"Acurx Pharmaceuticals, Inc.","Acurx Pharmaceuticals, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1736243,"Acurx Pharmaceuticals, Inc.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
 AD,AD,"Array Digital Infrastructure, Inc.","Array Digital Infrastructure, Inc. Common Shares",NYSE,,Common stock,True,821130,"ARRAY DIGITAL INFRASTRUCTURE, INC.",4812,Radiotelephone Communications,Communication Services,United States,1231,,Nasdaq Trader
@@ -218,7 +218,6 @@ ALGS,ALGS,"Aligos Therapeutics, Inc.","Aligos Therapeutics, Inc. - Common stock"
 ALGT,ALGT,Allegiant Travel Company,Allegiant Travel Company - Common Stock,Nasdaq,Nasdaq Global Select,Common stock,True,1362468,Allegiant Travel CO,4512,"Air Transportation, Scheduled",Industrials,United States,1231,Normal,Nasdaq Trader
 ALH,ALH,Alliance Laundry Holdings Inc.,Alliance Laundry Holdings Inc. Common Stock,NYSE,,Common stock,True,1317685,Alliance Laundry Holdings Inc.,3580,Refrigeration & Service Industry Machinery,Industrials,United States,1231,,Nasdaq Trader
 ALHC,ALHC,"Alignment Healthcare, Inc.","Alignment Healthcare, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,1832466,"Alignment Healthcare, Inc.",6324,Hospital & Medical Service Plans,Financials,United States,1231,Normal,Nasdaq Trader
-ALIS,ALIS,Calisa Acquisition Corp,Calisa Acquisition Corp - Ordinary shares,Nasdaq,Nasdaq Global Market,Common stock,True,2026767,Calisa Acquisition Corp,7374,Services-Computer Processing & Data Preparation,Technology,United States,1231,Normal,Nasdaq Trader
 ALIT,ALIT,"Alight, Inc.","Alight, Inc. Class A Common Stock",NYSE,,Common stock,True,1809104,"Alight, Inc. / Delaware",7389,"Services-Business Services, NEC",Industrials,United States,1231,,Nasdaq Trader
 ALK,ALK,"Alaska Air Group, Inc.","Alaska Air Group, Inc. Common Stock",NYSE,,Common stock,True,766421,"ALASKA AIR GROUP, INC.",4512,"Air Transportation, Scheduled",Industrials,United States,1231,,Nasdaq Trader
 ALKS,ALKS,Alkermes plc,Alkermes plc - Ordinary Shares,Nasdaq,Nasdaq Global Select,ADR / foreign issuer,True,1520262,Alkermes plc.,2834,Pharmaceutical Preparations,Health Care,Ireland,1231,Normal,Nasdaq Trader
@@ -323,6 +322,7 @@ ANT,ANT,"Anthropic, PBC","Anthropic, PBC - Class A Common Stock",Nasdaq,Nasdaq G
 ANTA,ANTA,Antalpha Platform Holding Company,Antalpha Platform Holding Company - Class A Ordinary Shares,Nasdaq,Nasdaq Global Market,ADR / foreign issuer,True,2044255,Antalpha Platform Holding Co,6221,Commodity Contracts Brokers & Dealers,Financials,Singapore,1231,Normal,Nasdaq Trader
 ANTX,ANTX,"AN2 Therapeutics, Inc.","AN2 Therapeutics, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,1880438,"AN2 Therapeutics, Inc.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
 ANVS,ANVS,"Annovis Bio, Inc.","Annovis Bio, Inc. Common Stock",NYSE,,Common stock,True,1477845,"Annovis Bio, Inc.",2834,Pharmaceutical Preparations,Health Care,United States,1231,,Nasdaq Trader
+AOMC,AOMC,American Ocean Minerals Corporation,American Ocean Minerals Corporation - Common Stock,Nasdaq,Nasdaq Capital Market,Common stock,True,,,,,Unclassified,,,Deficient,Nasdaq Trader
 AOMR,AOMR,"Angel Oak Mortgage REIT, Inc.","Angel Oak Mortgage REIT, Inc. Common Stock",NYSE,,Common stock,True,1766478,"Angel Oak Mortgage REIT, Inc.",6500,Real Estate,Real Estate,United States,1231,,Nasdaq Trader
 AON,AON,Aon plc,Aon plc Class A Ordinary Shares (Ireland),NYSE,,ADR / foreign issuer,True,315293,Aon plc,6411,"Insurance Agents, Brokers & Service",Financials,Ireland,1231,,Nasdaq Trader
 AORT,AORT,"Artivion, Inc.","Artivion, Inc. Common Stock",NYSE,,Common stock,True,784199,"ARTIVION, INC.",3841,Surgical & Medical Instruments & Apparatus,Health Care,United States,1231,,Nasdaq Trader
@@ -533,7 +533,7 @@ AYI,AYI,Acuity Inc.,Acuity Inc. Common Stock,NYSE,,Common stock,True,1144215,ACU
 AYTU,AYTU,"Aytu BioPharma, Inc.","Aytu BioPharma, Inc.  - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1385818,"AYTU BIOPHARMA, INC",2834,Pharmaceutical Preparations,Health Care,United States,0630,Normal,Nasdaq Trader
 AZ,AZ,A2Z Cust2Mate Solutions Corp.,A2Z Cust2Mate Solutions Corp. - Common Shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1866030,A2Z CUST2MATE SOLUTIONS CORP.,3569,"General Industrial Machinery & Equipment, NEC",Industrials,"Ontario, Canada",1231,Normal,Nasdaq Trader
 AZI,AZI,Autozi Internet Technology (Global) Ltd.,Autozi Internet Technology (Global) Ltd. - Class A Ordinary Shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1959726,Autozi Internet Technology (Global) Ltd.,7500,"Services-Automotive Repair, Services & Parking",Consumer Discretionary,Cayman Islands,,Normal,Nasdaq Trader
-AZIO,AZIO,"Azio AI Holdings, Inc.","Azio AI Holdings, Inc. - Common stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1563568,"AZIO AI HOLDINGS, INC.",3714,Motor Vehicle Parts & Accessories,Consumer Discretionary,United States,1231,Normal,Nasdaq Trader
+AZIO,AZIO,"Azio AI Holdings, Inc.","Azio AI Holdings, Inc. - Common stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1563568,"AZIO AI HOLDINGS, INC.",3714,Motor Vehicle Parts & Accessories,Consumer Discretionary,United States,1231,Deficient,Nasdaq Trader
 AZN,AZN,AstraZeneca PLC,AstraZeneca PLC Ordinary Shares,NYSE,,ADR / foreign issuer,True,901832,ASTRAZENECA PLC,2834,Pharmaceutical Preparations,Health Care,United Kingdom,1231,,Nasdaq Trader
 AZO,AZO,"AutoZone, Inc.","AutoZone, Inc. Common Stock",NYSE,,Common stock,True,866787,AUTOZONE INC,5531,Retail-Auto & Home Supply Stores,Consumer Discretionary,United States,0829,,Nasdaq Trader
 AZR,AZR,"Azora Therapeutics, Inc.","Azora Therapeutics, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1513525,"Azora Therapeutics, Inc. (DE)",2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
@@ -731,7 +731,7 @@ BLZR,BLZR,Trailblazer Acquisition Corp.,Trailblazer Acquisition Corp. - Class A 
 BMA,BMA,Banco Macro S.A. ADR (representing Ten,Banco Macro S.A.  ADR (representing Ten Class B Common Shares),NYSE,,ADR / foreign issuer,True,1347426,Macro Bank Inc.,6029,"Commercial Banks, NEC",Financials,Argentina,1231,,Nasdaq Trader
 BMBL,BMBL,Bumble Inc.,Bumble Inc. - common stock,Nasdaq,Nasdaq Global Select,Common stock,True,1830043,Bumble Inc.,7370,"Services-Computer Programming, Data Processing, Etc.",Technology,United States,1231,Normal,Nasdaq Trader
 BME,BME,Blackrock Health Sciences Trust,Blackrock Health Sciences Trust,NYSE,,Common stock,True,1314966,BlackRock Health Sciences Trust,,,Unclassified,United States,,,Nasdaq Trader
-BMEA,BMEA,"Biomea Fusion, Inc.","Biomea Fusion, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,1840439,"Biomea Fusion, Inc.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
+BMEA,BMEA,"Biomea Fusion, Inc.","Biomea Fusion, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,1840439,"Biomea Fusion, Inc.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Deficient,Nasdaq Trader
 BMEZ,BMEZ,BlackRock Health Sciences Term Trust,BlackRock Health Sciences Term Trust Common Shares of Beneficial Interest,NYSE,,Common stock,True,1785971,BlackRock Health Sciences Term Trust,,,Unclassified,United States,1231,,Nasdaq Trader
 BMGL,BMGL,Basel Medical Group Ltd,Basel Medical Group Ltd - ordinary shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,2004489,Basel Medical Group Ltd,8011,Services-Offices & Clinics of  Doctors of  Medicine,Health Care,Singapore,0630,Normal,Nasdaq Trader
 BMHL,BMHL,Bluemount Holdings Limited,Bluemount Holdings Limited - Class B Ordinary Shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,2027815,Bluemount Holdings Ltd,6199,Finance Services,Financials,Hong Kong,0331,Normal,Nasdaq Trader
@@ -850,7 +850,6 @@ BUI,BUI,"BlackRock Utility, Infrastructure & Power Opportunities Trust","BlackRo
 BULL,BULL,Webull Corporation,Webull Corporation - Class A Ordinary Shares,Nasdaq,Nasdaq Capital Market,Common stock,True,1866364,Webull Corp,6211,"Security Brokers, Dealers & Flotation Companies",Financials,United States,1231,Normal,Nasdaq Trader
 BUR,BUR,Burford Capital Limited,Burford Capital Limited Ordinary Shares,NYSE,,ADR / foreign issuer,True,1714174,Burford Capital Ltd,6199,Finance Services,Financials,Guernsey,1231,,Nasdaq Trader
 BURL,BURL,"Burlington Stores, Inc.","Burlington Stores, Inc. Common Stock",NYSE,,Common stock,True,1579298,"Burlington Stores, Inc.",5311,Retail-Department Stores,Consumer Discretionary,United States,0201,,Nasdaq Trader
-BURU,BURU,"Nuburu, Inc.","Nuburu, Inc. Common Stock",NYSE American,,Common stock,True,1814215,"Nuburu, Inc.",3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Technology,United States,1231,,Nasdaq Trader
 BUSE,BUSE,First Busey Corporation,First Busey Corporation - Common Stock,Nasdaq,Nasdaq Global Select,Common stock,True,314489,FIRST BUSEY CORP /NV/,6022,State Commercial Banks,Financials,United States,1231,Normal,Nasdaq Trader
 BUUU,BUUU,BUUU Group Limited,BUUU Group Limited - Class A Ordinary Share,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,2047273,BUUU Group Ltd,7900,Services-Amusement & Recreation Services,Consumer Discretionary,Hong Kong,,Normal,Nasdaq Trader
 BV,BV,"BrightView Holdings, Inc.","BrightView Holdings, Inc. Common Stock",NYSE,,Common stock,True,1734713,"BrightView Holdings, Inc.",0700,Agricultural Services,Consumer Staples,United States,0930,,Nasdaq Trader
@@ -1605,7 +1604,7 @@ EFOI,EFOI,"Energy Focus, Inc.","Energy Focus, Inc. - Common Stock",Nasdaq,Nasdaq
 EFOR,EFOR,"Everforth, Inc.","Everforth, Inc. Common Stock",NYSE,,Common stock,True,890564,Everforth Inc,7363,Services-Help Supply Services,Industrials,United States,1231,,Nasdaq Trader
 EFSC,EFSC,Enterprise Financial Services Corporation,Enterprise Financial Services Corporation - Common Stock,Nasdaq,Nasdaq Global Select,Common stock,True,1025835,ENTERPRISE FINANCIAL SERVICES CORP,6022,State Commercial Banks,Financials,United States,1231,Normal,Nasdaq Trader
 EFSI,EFSI,Eagle Financial Services Inc,Eagle Financial Services Inc - Common Stock,Nasdaq,Nasdaq Capital Market,Common stock,True,880641,EAGLE FINANCIAL SERVICES INC,6022,State Commercial Banks,Financials,United States,1231,Normal,Nasdaq Trader
-EFTY,EFTY,"Etoiles Capital Group Co., Ltd.","Etoiles Capital Group Co., Ltd. - Common Stock",Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,2058349,"ETOILES CAPITAL GROUP CO., LTD",8742,Services-Management Consulting Services,Industrials,Hong Kong,1231,Normal,Nasdaq Trader
+EFTY,EFTY,"Etoiles Capital Group Co., Ltd.","Etoiles Capital Group Co., Ltd. - Common Stock",Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,2058349,"ETOILES CAPITAL GROUP CO., LTD",8742,Services-Management Consulting Services,Industrials,Hong Kong,1231,Deficient,Nasdaq Trader
 EFX,EFX,"Equifax, Inc.","Equifax, Inc. Common Stock",NYSE,,Common stock,True,33185,EQUIFAX INC,7320,"Services-Consumer Credit Reporting, Collection Agencies",Industrials,United States,1231,,Nasdaq Trader
 EFXT,EFXT,Enerflex Ltd,Enerflex Ltd Common Shares,NYSE,,ADR / foreign issuer,True,1904856,Enerflex Ltd.,3560,General Industrial Machinery & Equipment,Industrials,Canada (Federal Level),1231,,Nasdaq Trader
 EG,EG,"Everest Group, Ltd.","Everest Group, Ltd. Common Stock",NYSE,,ADR / foreign issuer,True,1095073,"EVEREST GROUP, LTD.",6331,"Fire, Marine & Casualty Insurance",Financials,Bermuda,1231,,Nasdaq Trader
@@ -1899,7 +1898,7 @@ FLD,FLD,"Fold Holdings, Inc.","Fold Holdings, Inc. - Class A Common Stock",Nasda
 FLEX,FLEX,Flex Ltd.,Flex Ltd. - Ordinary Shares,Nasdaq,Nasdaq Global Select,Common stock,True,866374,FLEX LTD.,3672,Printed Circuit Boards,Technology,United States,0331,Normal,Nasdaq Trader
 FLG,FLG,"Flagstar Bank, N.A.","Flagstar Bank, N.A. Common Stock",NYSE,,Common stock,True,910073,"FLAGSTAR BANK, NATIONAL ASSOCIATION",6036,"Savings Institutions, Not Federally Chartered",Financials,United States,1231,,Nasdaq Trader
 FLGT,FLGT,"Fulgent Genetics, Inc.","Fulgent Genetics, Inc. - Common Stock",Nasdaq,Nasdaq Global Market,Common stock,True,1674930,"Fulgent Genetics, Inc.",8071,Services-Medical Laboratories,Health Care,United States,1231,Normal,Nasdaq Trader
-FLL,FLL,"Full House Resorts, Inc.","Full House Resorts, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,891482,FULL HOUSE RESORTS INC,7011,Hotels & Motels,Consumer Discretionary,United States,1231,Normal,Nasdaq Trader
+FLL,FLL,"Full House Resorts, Inc.","Full House Resorts, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,891482,FULL HOUSE RESORTS INC,7011,Hotels & Motels,Consumer Discretionary,United States,1231,Deficient,Nasdaq Trader
 FLNA,FLNA,"Filana Therapeutics, Inc.","Filana Therapeutics, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1069530,"FILANA THERAPEUTICS, INC.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Deficient,Nasdaq Trader
 FLNC,FLNC,"Fluence Energy, Inc.","Fluence Energy, Inc. - Class A Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,1868941,"Fluence Energy, Inc.",3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Technology,United States,0930,Normal,Nasdaq Trader
 FLNG,FLNG,FLEX LNG Ltd.,FLEX LNG Ltd. Ordinary Shares,NYSE,,ADR / foreign issuer,True,1772253,Flex LNG Ltd.,4400,Water Transportation,Industrials,Bermuda,1231,,Nasdaq Trader
@@ -2088,7 +2087,7 @@ GEOS,GEOS,Geospace Technologies Corporation,Geospace Technologies Corporation - 
 GERN,GERN,Geron Corporation,Geron Corporation - Common Stock,Nasdaq,Nasdaq Global Select,Common stock,True,886744,GERON CORP,2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
 GEV,GEV,GE Vernova Inc.,GE Vernova Inc. Common Stock,NYSE,,Common stock,True,1996810,GE Vernova Inc.,3600,Electronic & Other Electrical Equipment (No Computer Equip),Technology,United States,1231,,Nasdaq Trader
 GEVO,GEVO,"Gevo, Inc.","Gevo, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1392380,"Gevo, Inc.",2860,Industrial Organic Chemicals,Materials,United States,1231,Normal,Nasdaq Trader
-GFAI,GFAI,"Guardforce AI Co., Limited","Guardforce AI Co., Limited - Class A Ordinary Shares",Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1804469,"Guardforce AI Co., Ltd.",7381,"Services-Detective, Guard & Armored Car Services",Industrials,Singapore,1231,Deficient,Nasdaq Trader
+GFAI,GFAI,"Guardforce AI Co., Limited","Guardforce AI Co., Limited - Class A Ordinary Shares",Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1804469,"Guardforce AI Co., Ltd.",7381,"Services-Detective, Guard & Armored Car Services",Industrials,Singapore,1231,Normal,Nasdaq Trader
 GFF,GFF,Griffon Corporation,Griffon Corporation Common Stock,NYSE,,Common stock,True,50725,GRIFFON CORP,3442,"Metal Doors, Sash, Frames, Moldings & Trim",Industrials,United States,0930,,Nasdaq Trader
 GFI,GFI,Gold Fields Limited,Gold Fields Limited American Depositary Shares,NYSE,,ADR / foreign issuer,True,1172724,GOLD FIELDS LTD,1040,Gold and Silver Ores,Materials,South Africa,1231,,Nasdaq Trader
 GFL,GFL,GFL Environmental Inc.,"GFL Environmental Inc. Subordinate voting shares, no par value",NYSE,,Common stock,True,1780232,GFL Environmental Inc.,4953,Refuse Systems,Utilities,United States,1231,,Nasdaq Trader
@@ -2259,6 +2258,7 @@ GURE,GURE,"Gulf Resources, Inc.","Gulf Resources, Inc. - Common Stock",Nasdaq,Na
 GUT,GUT,Gabelli Utility Trust (The),Gabelli Utility Trust (The) Common Stock,NYSE,,Common stock,True,1080720,GABELLI UTILITY TRUST,,,Unclassified,United States,1231,,Nasdaq Trader
 GUTS,GUTS,"Fractyl Health, Inc.","Fractyl Health, Inc. - Common Stock",Nasdaq,Nasdaq Global Market,Common stock,True,1572616,"FRACTYL HEALTH, INC.",3841,Surgical & Medical Instruments & Apparatus,Health Care,United States,1231,Deficient,Nasdaq Trader
 GVA,GVA,Granite Construction Incorporated,Granite Construction Incorporated Common Stock,NYSE,,Common stock,True,861459,GRANITE CONSTRUCTION INC,1600,Heavy Construction Other Than Bldg Const - Contractors,Industrials,United States,1231,,Nasdaq Trader
+GVAI,GVAI,Goodvision AI Holding Limited,Goodvision AI Holding Limited - Class A Ordinary shares,Nasdaq,Nasdaq Global Market,Common stock,True,,,,,Unclassified,,,Normal,Nasdaq Trader
 GVH,GVH,Globavend Holdings Limited,Globavend Holdings Limited - Ord Shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1978527,Globavend Holdings Ltd,4731,Arrangement of  Transportation of  Freight & Cargo,Industrials,Australia,,Normal,Nasdaq Trader
 GWAV,GWAV,"Greenwave Technology Solutions, Inc.","Greenwave Technology Solutions, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1589149,"Greenwave Technology Solutions, Inc.",5051,Wholesale-Metals Service Centers & of fices,Industrials,United States,1231,Normal,Nasdaq Trader
 GWRE,GWRE,"Guidewire Software, Inc.","Guidewire Software, Inc. Common Stock",NYSE,,Common stock,True,1528396,"Guidewire Software, Inc.",7372,Services-Prepackaged Software,Technology,United States,0731,,Nasdaq Trader
@@ -2591,7 +2591,6 @@ INTT,INTT,inTest Corporation,inTest Corporation Common Stock,NYSE American,,Comm
 INTU,INTU,Intuit Inc.,Intuit Inc. - Common Stock,Nasdaq,Nasdaq Global Select,Common stock,True,896878,INTUIT INC.,7372,Services-Prepackaged Software,Technology,United States,0731,Normal,Nasdaq Trader
 INTZ,INTZ,Intrusion Inc.,Intrusion Inc. - Common Stock,Nasdaq,Nasdaq Capital Market,Common stock,True,736012,INTRUSION INC,3576,Computer Communications Equipment,Technology,United States,1231,Deficient,Nasdaq Trader
 INUV,INUV,"Inuvo, Inc.","Inuvo, Inc.",NYSE American,,Common stock,True,829323,"Inuvo, Inc.",7310,Services-Advertising,Industrials,United States,1231,,Nasdaq Trader
-INV,INV,"Innventure, Inc.","Innventure, Inc. - Common Stock",Nasdaq,Nasdaq Global Market,Common stock,True,2001557,"Innventure, Inc.",6770,Blank Checks,Shell Companies / SPACs,United States,1231,Deficient,Nasdaq Trader
 INVA,INVA,"Innoviva, Inc.","Innoviva, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,1080014,"Innoviva, Inc.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
 INVE,INVE,"INVE Technologies, Inc.","INVE Technologies, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1036044,"INVE Technologies, Inc.",3577,"Computer Peripheral Equipment, NEC",Technology,United States,1231,Normal,Nasdaq Trader
 INVH,INVH,Invitation Homes Inc.,Invitation Homes Inc. Common Stock,NYSE,,Common stock,True,1687229,Invitation Homes Inc.,6510,Real Estate Operators (No Developers) & Lessors,Real Estate,United States,1231,,Nasdaq Trader
@@ -3374,6 +3373,7 @@ MZYX,MZYX,MOZAYYX Acquisition Corp.,MOZAYYX Acquisition Corp. Class A Ordinary S
 NA,NA,Nano Labs Ltd,Nano Labs Ltd - Class A Ordinary Shares,Nasdaq,Nasdaq Global Market,ADR / foreign issuer,True,1872302,Nano Labs Ltd,3674,Semiconductors & Related Devices,Technology,China,1231,Normal,Nasdaq Trader
 NAAS,NAAS,NaaS Technology Inc.,NaaS Technology Inc. - American Depositary Shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1712178,NaaS Technology Inc.,5990,"Retail-Retail Stores, NEC",Consumer Discretionary,China,,Normal,Nasdaq Trader
 NABL,NABL,"N-able, Inc.","N-able, Inc. Common Stock",NYSE,,Common stock,True,1834488,"N-able, Inc.",7372,Services-Prepackaged Software,Technology,United States,1231,,Nasdaq Trader
+NACB,NACB,"National Capital Bancorp, Inc.","National Capital Bancorp, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1947463,ODNB Financial Corp,6022,State Commercial Banks,Financials,United States,1231,Normal,Nasdaq Trader
 NAGE,NAGE,"Niagen Bioscience, Inc.","Niagen Bioscience, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1386570,"Niagen Bioscience, Inc.",2833,Medicinal Chemicals & Botanical Products,Health Care,United States,1231,Normal,Nasdaq Trader
 NAII,NAII,"Natural Alternatives International, Inc.","Natural Alternatives International, Inc. - Common Stock",Nasdaq,Nasdaq Global Market,Common stock,True,787253,NATURAL ALTERNATIVES INTERNATIONAL INC,2833,Medicinal Chemicals & Botanical Products,Health Care,United States,0630,Normal,Nasdaq Trader
 NAK,NAK,"Northern Dynasty Minerals, Ltd.","Northern Dynasty Minerals, Ltd. Common Stock",NYSE American,,ADR / foreign issuer,True,1164771,NORTHERN DYNASTY MINERALS LTD,1040,Gold and Silver Ores,Materials,"British Columbia, Canada",1231,,Nasdaq Trader
@@ -3489,7 +3489,7 @@ NMP,NMP,NMP Acquisition Corp.,NMP Acquisition Corp. - Class A Ordinary Shares,Na
 NMR,NMR,Nomura Holdings Inc ADR,Nomura Holdings Inc ADR American Depositary Shares,NYSE,,ADR / foreign issuer,True,1163653,NOMURA HOLDINGS INC,6211,"Security Brokers, Dealers & Flotation Companies",Financials,Japan,0331,,Nasdaq Trader
 NMRA,NMRA,"Neumora Therapeutics, Inc.","Neumora Therapeutics, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,1885522,"Neumora Therapeutics, Inc.",2836,"Biological Products, (No Diagnostic Substances)",Health Care,United States,1231,Deficient,Nasdaq Trader
 NMRK,NMRK,"Newmark Group, Inc.","Newmark Group, Inc. - Class A Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,1690680,"NEWMARK GROUP, INC.",6531,Real Estate Agents & Managers (For Others),Real Estate,United States,1231,Normal,Nasdaq Trader
-NMTC,NMTC,NeuroOne Medical Technologies Corporation,NeuroOne Medical Technologies Corporation - Common Stock,Nasdaq,Nasdaq Capital Market,Common stock,True,1500198,NEUROONE MEDICAL TECHNOLOGIES Corp,3841,Surgical & Medical Instruments & Apparatus,Health Care,United States,0930,Normal,Nasdaq Trader
+NMTC,NMTC,NeuroOne Medical Technologies Corporation,NeuroOne Medical Technologies Corporation - Common Stock,Nasdaq,Nasdaq Capital Market,Common stock,True,1500198,NEUROONE MEDICAL TECHNOLOGIES Corp,3841,Surgical & Medical Instruments & Apparatus,Health Care,United States,0930,Deficient,Nasdaq Trader
 NN,NN,NextNav Inc.,NextNav Inc. - Common stock,Nasdaq,Nasdaq Capital Market,Common stock,True,1865631,NEXTNAV INC.,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Technology,United States,1231,Normal,Nasdaq Trader
 NNBR,NNBR,"NN, Inc.","NN, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,918541,NN INC,3540,Metalworkg Machinery & Equipment,Industrials,United States,1231,Normal,Nasdaq Trader
 NNDM,NNDM,Nano Dimension Ltd.,Nano Dimension Ltd. - American Depositary Shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1643303,Nano Dimension Ltd.,3672,Printed Circuit Boards,Technology,United States,1231,Normal,Nasdaq Trader
@@ -3622,7 +3622,7 @@ NXTT,NXTT,Next Technology Holding Inc.,Next Technology Holding Inc. - Ordinary S
 NYAX,NYAX,Nayax Ltd.,Nayax Ltd. - Ordinary Shares,Nasdaq,Nasdaq Global Select,ADR / foreign issuer,True,1901279,Nayax Ltd.,7372,Services-Prepackaged Software,Technology,Israel,1231,Normal,Nasdaq Trader
 NYC,NYC,American Strategic Investment Co.,American Strategic Investment Co. Class A Common Stock,NYSE,,Common stock,True,1595527,American Strategic Investment Co.,6798,Real Estate Investment Trusts,Real Estate,United States,1231,,Nasdaq Trader
 NYT,NYT,New York Times Company (The),New York Times Company (The) Common Stock,NYSE,,Common stock,True,71691,NEW YORK TIMES CO,2711,Newspapers: Publishing or  Publishing & Printing,Communication Services,United States,1231,,Nasdaq Trader
-NYXH,NYXH,Nyxoah SA,Nyxoah SA - Ordinary Shares,Nasdaq,Nasdaq Global Market,ADR / foreign issuer,True,1857190,Nyxoah SA,3841,Surgical & Medical Instruments & Apparatus,Health Care,Belgium,1231,Normal,Nasdaq Trader
+NYXH,NYXH,Nyxoah SA,Nyxoah SA - Ordinary Shares,Nasdaq,Nasdaq Global Market,ADR / foreign issuer,True,1857190,Nyxoah SA,3841,Surgical & Medical Instruments & Apparatus,Health Care,Belgium,1231,Deficient,Nasdaq Trader
 O,O,Realty Income Corporation,Realty Income Corporation Common Stock,NYSE,,Common stock,True,726728,REALTY INCOME CORP,6798,Real Estate Investment Trusts,Real Estate,United States,1231,,Nasdaq Trader
 OABI,OABI,"OmniAb, Inc.","OmniAb, Inc. - Common Stock",Nasdaq,Nasdaq Global Market,Common stock,True,1846253,"OmniAb, Inc.",8731,Services-Commercial Physical & Biological Research,Health Care,United States,1231,Normal,Nasdaq Trader
 OACC,OACC,Oaktree Acquisition Corp. III Life Sciences,Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share,Nasdaq,Nasdaq Global Market,Common stock,True,2029769,Oaktree Acquisition Corp. III Life Sciences,6770,Blank Checks,Shell Companies / SPACs,United States,1231,Normal,Nasdaq Trader
@@ -3690,7 +3690,6 @@ OMC,OMC,Omnicom Group Inc.,Omnicom Group Inc. Common Stock,NYSE,,Common stock,Tr
 OMCL,OMCL,"Omnicell, Inc.","Omnicell, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,926326,"OMNICELL, INC.",3571,Electronic Computers,Technology,United States,1231,Normal,Nasdaq Trader
 OMDA,OMDA,"Omada Health, Inc.","Omada Health, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,1611115,"Omada Health, Inc.",8000,Services-Health Services,Health Care,United States,1231,Normal,Nasdaq Trader
 OMER,OMER,Omeros Corporation,Omeros Corporation - Common Stock,Nasdaq,Nasdaq Global Market,Common stock,True,1285819,OMEROS CORP,2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
-OMEX,OMEX,"Odyssey Marine Exploration, Inc.","Odyssey Marine Exploration, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,798528,ODYSSEY MARINE EXPLORATION INC,4400,Water Transportation,Industrials,United States,1231,Deficient,Nasdaq Trader
 OMF,OMF,"OneMain Holdings, Inc.","OneMain Holdings, Inc. Common Stock",NYSE,,Common stock,True,1584207,"OneMain Holdings, Inc.",6141,Personal Credit Institutions,Financials,United States,1231,,Nasdaq Trader
 OMSE,OMSE,OMS Energy Technologies Inc.,OMS Energy Technologies Inc. - Ordinary Shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,2012219,OMS Energy Technologies Inc.,3533,Oil & Gas Field Machinery & Equipment,Industrials,Singapore,,Normal,Nasdaq Trader
 OMSW,OMSW,Ohmyswift Limited,Ohmyswift Limited - Class A Ordinary Shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1944902,Ohmyswift Ltd,6531,Real Estate Agents & Managers (For Others),Real Estate,Singapore,1231,Normal,Nasdaq Trader
@@ -4188,7 +4187,6 @@ RECT,RECT,Rectitude Holdings Ltd,Rectitude Holdings Ltd - Ordinary Shares,Nasdaq
 REED,REED,"Reed's, Inc.","Reed's, Inc. Common Stock",NYSE American,,Common stock,True,1140215,"REED'S, INC.",2086,Bottled & Canned Soft Drinks & Carbonated Waters,Consumer Staples,United States,1231,,Nasdaq Trader
 REF,REF,Reformation Inc.,Reformation Inc. Common Stock,NYSE,,Common stock,True,1787117,Reformation Inc.,2330,"Women's, Misses':  and Juniors Outerwear",Consumer Discretionary,United States,1231,,Nasdaq Trader
 REFI,REFI,"Chicago Atlantic Real Estate Finance, Inc.","Chicago Atlantic Real Estate Finance, Inc. - Common Stock",Nasdaq,Nasdaq Global Market,Common stock,True,1867949,"Chicago Atlantic Real Estate Finance, Inc.",6798,Real Estate Investment Trusts,Real Estate,United States,1231,Normal,Nasdaq Trader
-REFR,REFR,Research Frontiers Incorporated,Research Frontiers Incorporated - Common Stock,Nasdaq,Nasdaq Capital Market,Common stock,True,793524,RESEARCH FRONTIERS INC,6794,Patent Owners & Lessors,Financials,United States,1231,Deficient,Nasdaq Trader
 REG,REG,Regency Centers Corporation,Regency Centers Corporation - Common Stock,Nasdaq,Nasdaq Global Select,Common stock,True,910606,REGENCY CENTERS CORP,6798,Real Estate Investment Trusts,Real Estate,United States,1231,Normal,Nasdaq Trader
 REGN,REGN,"Regeneron Pharmaceuticals, Inc.","Regeneron Pharmaceuticals, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,872589,"REGENERON PHARMACEUTICALS, INC.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
 REI,REI,"Ring Energy, Inc.","Ring Energy, Inc. Common Stock",NYSE American,,Common stock,True,1384195,"RING ENERGY, INC.",1311,Crude Petroleum & Natural Gas,Energy,United States,1231,,Nasdaq Trader
@@ -4295,7 +4293,6 @@ RPAY,RPAY,Repay Holdings Corporation,Repay Holdings Corporation - Class A Common
 RPC,RPC,"Ridgepost Capital, Inc.","Ridgepost Capital, Inc. Class A Common Stock",NYSE,,Common stock,True,1841968,"Ridgepost Capital, Inc.",6282,Investment Advice,Financials,United States,1231,,Nasdaq Trader
 RPD,RPD,"Rapid7, Inc.","Rapid7, Inc. - Common Stock",Nasdaq,Nasdaq Global Market,Common stock,True,1560327,"Rapid7, Inc.",7372,Services-Prepackaged Software,Technology,United States,1231,Normal,Nasdaq Trader
 RPGL,RPGL,Republic Power Group Limited,Republic Power Group Limited - Class A Ordinary Shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1912884,Republic Power Group Ltd,7372,Services-Prepackaged Software,Technology,Singapore,0630,Delinquent,Nasdaq Trader
-RPID,RPID,"Rapid Micro Biosystems, Inc.","Rapid Micro Biosystems, Inc. - Class A Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1380106,"RAPID MICRO BIOSYSTEMS, INC.",3826,Laboratory Analytical Instruments,Technology,United States,1231,Deficient,Nasdaq Trader
 RPM,RPM,RPM International Inc.,RPM International Inc. Common Stock,NYSE,,Common stock,True,110621,RPM INTERNATIONAL INC/DE/,2851,"Paints, Varnishes, Lacquers, Enamels & Allied Prods",Materials,United States,0531,,Nasdaq Trader
 RPRX,RPRX,Royalty Pharma plc,Royalty Pharma plc - Class A Ordinary Shares,Nasdaq,Nasdaq Global Select,Common stock,True,1802768,Royalty Pharma plc,2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
 RPT,RPT,Rithm Property Trust Inc.,Rithm Property Trust Inc. Common stock,NYSE,,Common stock,True,1614806,Rithm Property Trust Inc.,6798,Real Estate Investment Trusts,Real Estate,United States,1231,,Nasdaq Trader
@@ -4340,7 +4337,7 @@ RYAAY,RYAAY,Ryanair Holdings plc,"Ryanair Holdings plc - American Depositary Sha
 RYAM,RYAM,Rayonier Advanced Materials Inc.,Rayonier Advanced Materials Inc. Common Stock,NYSE,,Common stock,True,1597672,RAYONIER ADVANCED MATERIALS INC.,2611,Pulp Mills,Materials,United States,1231,,Nasdaq Trader
 RYAN,RYAN,"Ryan Specialty Holdings, Inc.","Ryan Specialty Holdings, Inc. Class A Common Stock",NYSE,,Common stock,True,1849253,"RYAN SPECIALTY HOLDINGS, INC.",6411,"Insurance Agents, Brokers & Service",Financials,United States,1231,,Nasdaq Trader
 RYDE,RYDE,Ryde Group Ltd.,Ryde Group Ltd. Class A Ordinary Shares,NYSE American,,ADR / foreign issuer,True,1971115,Ryde Group Ltd,7389,"Services-Business Services, NEC",Industrials,Singapore,1231,,Nasdaq Trader
-RYET,RYET,Ruanyun Edai Technology Inc.,Ruanyun Edai Technology Inc. - Ordinary shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1873454,Ruanyun Edai Technology Inc.,7372,Services-Prepackaged Software,Technology,China,0331,Deficient,Nasdaq Trader
+RYET,RYET,Ruanyun Edai Technology Inc.,Ruanyun Edai Technology Inc. - Class A Ordinary Shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1873454,Ruanyun Edai Technology Inc.,7372,Services-Prepackaged Software,Technology,China,0331,Deficient,Nasdaq Trader
 RYM,RYM,"RYTHM, Inc.","RYTHM, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1800637,"RYTHM, Inc.",0700,Agricultural Services,Consumer Staples,United States,1231,Normal,Nasdaq Trader
 RYN,RYN,Rayonier Inc. REIT,Rayonier Inc. REIT Common Stock,NYSE,,Common stock,True,52827,RAYONIER INC,6798,Real Estate Investment Trusts,Real Estate,United States,1231,,Nasdaq Trader
 RYOJ,RYOJ,"rYojbaba Co., Ltd.","rYojbaba Co., Ltd. - Common Shares",Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,2012600,"rYojbaba Co., Ltd.",8742,Services-Management Consulting Services,Industrials,Japan,1231,Normal,Nasdaq Trader
@@ -4488,7 +4485,7 @@ SHOE,SHOE,"Shoe Station Group, Inc.","Shoe Station Group, Inc. - Common Stock",N
 SHOO,SHOO,"Steven Madden, Ltd.","Steven Madden, Ltd. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,913241,"STEVEN MADDEN, LTD.",3140,"Footwear, (No Rubber)",Consumer Discretionary,United States,1231,Normal,Nasdaq Trader
 SHOP,SHOP,Shopify Inc.,Shopify Inc. - Class A Subordinate Voting Shares,Nasdaq,Nasdaq Global Select,ADR / foreign issuer,True,1594805,SHOPIFY INC.,7372,Services-Prepackaged Software,Technology,"Ontario, Canada",1231,Normal,Nasdaq Trader
 SHOT,SHOT,RMG ML Sports Holdings,RMG ML Sports Holdings - Class A Ordinary Shares,Nasdaq,Nasdaq Global Market,Common stock,True,2104879,RMG ML Sports Holdings,6770,Blank Checks,Shell Companies / SPACs,United States,1231,Normal,Nasdaq Trader
-SHPH,SHPH,"Shuttle Pharmaceuticals Holdings, Inc.","Shuttle Pharmaceuticals Holdings, Inc. - common stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1757499,"Shuttle Pharmaceuticals Holdings, Inc.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
+SHPH,SHPH,"Shuttle Pharmaceuticals Holdings, Inc.","Shuttle Pharmaceuticals Holdings, Inc. - common stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1757499,"Shuttle Pharmaceuticals Holdings, Inc.",2834,Pharmaceutical Preparations,Health Care,United States,1231,Delinquent,Nasdaq Trader
 SHW,SHW,Sherwin-Williams Company (The),Sherwin-Williams Company (The) Common Stock,NYSE,,Common stock,True,89800,SHERWIN WILLIAMS CO,5200,"Retail-Building Materials, Hardware, Garden Supply",Consumer Discretionary,United States,1231,,Nasdaq Trader
 SI,SI,"Shoulder Innovations, Inc.","Shoulder Innovations, Inc. Common Stock",NYSE,,Common stock,True,1699350,"SHOULDER INNOVATIONS, INC.",3841,Surgical & Medical Instruments & Apparatus,Health Care,United States,1231,,Nasdaq Trader
 SIBN,SIBN,"SI-BONE, Inc.","SI-BONE, Inc. - Common Stock",Nasdaq,Nasdaq Global Market,Common stock,True,1459839,"SI-BONE, Inc.",3841,Surgical & Medical Instruments & Apparatus,Health Care,United States,1231,Normal,Nasdaq Trader
@@ -4863,7 +4860,6 @@ TG,TG,Tredegar Corporation,Tredegar Corporation Common Stock,NYSE,,Common stock,
 TGB,TGB,Trekor Metals Limited,Trekor Metals Limited Common Shares,NYSE American,,ADR / foreign issuer,True,878518,Trekor Metals Ltd,1040,Gold and Silver Ores,Materials,"British Columbia, Canada",1231,,Nasdaq Trader
 TGE,TGE,The Generation Essentials Group,The Generation Essentials Group Class A Ordinary Shares,NYSE,,ADR / foreign issuer,True,2053456,Generation Essentials Group,2721,Periodicals: Publishing or  Publishing & Printing,Communication Services,Cayman Islands,1231,,Nasdaq Trader
 TGEN,TGEN,Tecogen Inc.,Tecogen Inc. Common Stock,NYSE American,,Common stock,True,1537435,TECOGEN INC.,3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,Industrials,United States,1231,,Nasdaq Trader
-TGHL,TGHL,The GrowHub Limited,The GrowHub Limited - Class A Ordinary Shares,Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,2024114,GrowHub Ltd,7374,Services-Computer Processing & Data Preparation,Technology,Singapore,,Deficient,Nasdaq Trader
 TGLS,TGLS,Tecnoglass Holdings Inc.,Tecnoglass Holdings Inc. Common Stock,NYSE,,Common stock,True,1534675,Tecnoglass Holdings Inc.,3211,Flat Glass,Materials,United States,1231,,Nasdaq Trader
 TGS,TGS,Transportadora de Gas del Sur SA TGS,Transportadora de Gas del Sur SA TGS Common Stock,NYSE,,ADR / foreign issuer,True,931427,GAS TRANSPORTER OF THE SOUTH INC,4922,Natural Gas Transmission,Energy,Argentina,1231,,Nasdaq Trader
 TGT,TGT,Target Corporation,Target Corporation Common Stock,NYSE,,Common stock,True,27419,TARGET CORP,5331,Retail-Variety Stores,Consumer Staples,United States,0201,,Nasdaq Trader
@@ -5546,7 +5542,7 @@ ZCMD,ZCMD,Zhongchao Inc.,Zhongchao Inc. - Class A Ordinary Shares,Nasdaq,Nasdaq 
 ZD,ZD,"Ziff Davis, Inc.","Ziff Davis, Inc. - Common Stock",Nasdaq,Nasdaq Global Select,Common stock,True,1084048,"ZIFF DAVIS, INC.",4822,Telegraph & Other Message Communications,Communication Services,United States,1231,Normal,Nasdaq Trader
 ZDAI,ZDAI,"DirectBooking Technology Co., Ltd.","DirectBooking Technology Co., Ltd. - Class A Ordinary Shares",Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1966678,"DirectBooking Technology Co., Ltd.",1540,General Bldg Contractors - Nonresidential Bldgs,Industrials,Hong Kong,0331,Normal,Nasdaq Trader
 ZDGE,ZDGE,"Zedge, Inc.","Zedge, Inc. Class B Common Stock",NYSE American,,Common stock,True,1667313,"Zedge, Inc.",7372,Services-Prepackaged Software,Technology,United States,0731,,Nasdaq Trader
-ZENA,ZENA,"ZenaTech, Inc.","ZenaTech, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1997403,"ZenaTech, Inc.",7372,Services-Prepackaged Software,Technology,"British Columbia, Canada",1231,Normal,Nasdaq Trader
+ZENA,ZENA,"ZenaTech, Inc.","ZenaTech, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1997403,"ZenaTech, Inc.",7372,Services-Prepackaged Software,Technology,"British Columbia, Canada",1231,Deficient,Nasdaq Trader
 ZEO,ZEO,Zeo Energy Corporation,Zeo Energy Corporation - Class A Common Stock,Nasdaq,Nasdaq Capital Market,Common stock,True,1865506,Zeo Energy Corp.,1700,Construction - Special Trade Contractors,Industrials,United States,1231,Deficient,Nasdaq Trader
 ZEPP,ZEPP,Zepp Health Corporation,"Zepp Health Corporation American depositary shares, each representing sixteen Class A ordinary shares",NYSE,,ADR / foreign issuer,True,1720446,Zepp Health Corp,3571,Electronic Computers,Technology,China,1231,,Nasdaq Trader
 ZETA,ZETA,Zeta Global Holdings Corp.,Zeta Global Holdings Corp. Class A Common Stock,NYSE,,Common stock,True,1851003,Zeta Global Holdings Corp.,7372,Services-Prepackaged Software,Technology,United States,1231,,Nasdaq Trader
@@ -5667,6 +5663,7 @@ ACMG,ACMG,American Century Mid Cap Growth Insights ETF,American Century Mid Cap 
 ACMM,ACMM,Corgi ACMR 2x Daily ETF,Corgi ACMR 2x Daily ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 ACOM,ACOM,Harbor Active Commodity ETF,Harbor Active Commodity ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 ACONW,ACONW,"Aclarion, Inc.","Aclarion, Inc. - Warrant",Nasdaq,Nasdaq Capital Market,Warrant,False,1635077,"Aclarion, Inc.",8071,Services-Medical Laboratories,Health Care,United States,1231,Normal,Nasdaq Trader
+ACOR,ACOR,Allspring Large Cap Core Fund,Allspring Large Cap Core Fund,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 ACP,ACP,abrdn Income Credit Strategies Fund,abrdn Income Credit Strategies Fund Common Shares,NYSE,,Closed-end fund / trust,False,1503290,abrdn Income Credit Strategies Fund,,,Unclassified,,,,Nasdaq Trader
 ACP$A,ACP-PA,abrdn Income Credit Strategies Fund 5.250% Series A Perpetual Preferred Stock,abrdn Income Credit Strategies Fund 5.250% Series A Perpetual Preferred Stock,NYSE,,Preferred / depositary,False,1503290,abrdn Income Credit Strategies Fund,,,Unclassified,,,,Nasdaq Trader
 ACQQ,ACQQ,ProShares Nasdaq-100 Autocallable Income ETF,ProShares Nasdaq-100 Autocallable Income ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
@@ -5843,8 +5840,6 @@ ALDB,ALDB,Aptus Laddered Deep Buffer ETF,Aptus Laddered Deep Buffer ETF,Cboe BZX
 ALFUU,ALFUU,Centurion Acquisition Corp.,Centurion Acquisition Corp. - Unit,Nasdaq,Nasdaq Global Market,Unit,False,2010930,Centurion Acquisition Corp.,6770,Blank Checks,Shell Companies / SPACs,United States,1231,Delinquent,Nasdaq Trader
 ALFUW,ALFUW,Centurion Acquisition Corp.,Centurion Acquisition Corp. - Warrant,Nasdaq,Nasdaq Global Market,Warrant,False,2010930,Centurion Acquisition Corp.,6770,Blank Checks,Shell Companies / SPACs,United States,1231,Delinquent,Nasdaq Trader
 ALIL,ALIL,Argent Focused Small Cap ETF,Argent Focused Small Cap ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
-ALISR,ALISR,Calisa Acquisition Corp,Calisa Acquisition Corp - Right,Nasdaq,Nasdaq Global Market,Right,False,2026767,Calisa Acquisition Corp,7374,Services-Computer Processing & Data Preparation,Technology,United States,1231,Normal,Nasdaq Trader
-ALISU,ALISU,Calisa Acquisition Corp,Calisa Acquisition Corp - Units,Nasdaq,Nasdaq Global Market,Unit,False,2026767,Calisa Acquisition Corp,7374,Services-Computer Processing & Data Preparation,Technology,United States,1231,Normal,Nasdaq Trader
 ALL$B,ALL-PB,Allstate Corporation (The) 5.100% Fixed-to-Floating Rate Subordinated Debentures due 2053,Allstate Corporation (The) 5.100% Fixed-to-Floating Rate Subordinated Debentures due 2053,NYSE,,Preferred / depositary,False,899051,ALLSTATE CORP,6331,"Fire, Marine & Casualty Insurance",Financials,United States,1231,,Nasdaq Trader
 ALL$H,ALL-PH,"Allstate Corporation (The) Depositary Shares each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series H","Allstate Corporation (The) Depositary Shares each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series H",NYSE,,Preferred / depositary,False,899051,ALLSTATE CORP,6331,"Fire, Marine & Casualty Insurance",Financials,United States,1231,,Nasdaq Trader
 ALL$I,ALL-PI,"Allstate Corporation (The) Depositary Shares each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series I","Allstate Corporation (The) Depositary Shares each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series I",NYSE,,Preferred / depositary,False,899051,ALLSTATE CORP,6331,"Fire, Marine & Casualty Insurance",Financials,United States,1231,,Nasdaq Trader
@@ -5943,6 +5938,7 @@ APFS,APFS,Artisan Focus Fund: ETF Class Shares,Artisan Focus Fund: ETF Class Sha
 APHG,APHG,Leverage Shares 2X Long APH Daily ETF,Leverage Shares 2X Long APH Daily ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 APHU,APHU,T-REX 2X Long APH Daily Target ETF,T-REX 2X Long APH Daily Target ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 APIE,APIE,ActivePassive International Equity ETF,ActivePassive International Equity ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+APLG,APLG,Allspring Premier Large Company Growth Fund,Allspring Premier Large Company Growth Fund,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 APLMW,APLMW,Apollomics Inc.,Apollomics Inc. - Warrant,Nasdaq,Nasdaq Capital Market,Warrant,False,1944885,Apollomics Inc.,2834,Pharmaceutical Preparations,Health Care,United States,1231,Normal,Nasdaq Trader
 APLU,APLU,Allspring Core Plus ETF,Allspring Core Plus ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 APLX,APLX,Tradr 2X Long APLD Daily ETF,Tradr 2X Long APLD Daily ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -6366,6 +6362,7 @@ BIT,BIT,BlackRock Multi-Sector Income Trust,BlackRock Multi-Sector Income Trust 
 BITA,BITA,iShares Bitcoin Premium Income ETF,iShares Bitcoin Premium Income ETF,Nasdaq,Nasdaq Global Market,ETF,False,2089969,iShares Bitcoin Premium Income ETF,,,Unclassified,,,Normal,Nasdaq Trader
 BITB,BITB,Bitwise Bitcoin ETF,Bitwise Bitcoin ETF,NYSE Arca,,ETF,False,1763415,Bitwise Bitcoin ETF,,,Unclassified,,,,Nasdaq Trader
 BITC,BITC,Bitwise Trendwise Bitcoin and Treasuries Rotation Strategy ETF,Bitwise Trendwise Bitcoin and Treasuries Rotation Strategy ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+BITH,BITH,3x Bitcoin ETF,3x Bitcoin ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 BITI,BITI,ProShares Short Bitcoin ETF,ProShares Short Bitcoin ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 BITO,BITO,ProShares Bitcoin ETF,ProShares Bitcoin ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 BITQ,BITQ,Bitwise Crypto Industry Innovators ETF,Bitwise Crypto Industry Innovators ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -6626,6 +6623,7 @@ BUZZ,BUZZ,VanEck Social Sentiment ETF,VanEck Social Sentiment ETF,NYSE Arca,,ETF
 BVAL,BVAL,Bluemonte Large Cap Value ETF,Bluemonte Large Cap Value ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 BW$A,BW-PA,"Babcock & Wilcox Enterprises, Inc. 7.75% Series A Cumulative Perpetual Preferred Stock","Babcock & Wilcox Enterprises, Inc. 7.75% Series A Cumulative Perpetual Preferred Stock",NYSE,,Preferred / depositary,False,1630805,"Babcock & Wilcox Enterprises, Inc.",3433,"Heating Equipment, Except Electric & Warm Air Furnaces",Industrials,United States,1231,,Nasdaq Trader
 BWBBP,BWBBP,"Bridgewater Bancshares, Inc.","Bridgewater Bancshares, Inc. - Depositary Shares, Each Representing a 1/100th Interest in a Share of 5.875% Non-Cumulative Perpetual Preferred Stock, Series A",Nasdaq,Nasdaq Capital Market,Preferred / depositary,False,1341317,Bridgewater Bancshares Inc,6022,State Commercial Banks,Financials,United States,1231,Normal,Nasdaq Trader
+BWEM,BWEM,Brickworks Extended Market ETF,Brickworks Extended Market ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 BWET,BWET,Breakwave Tanker Shipping ETF,Breakwave Tanker Shipping ETF,NYSE Arca,,ETF,False,1610940,Amplify Commodity Trust,,,Unclassified,,,,Nasdaq Trader
 BWG,BWG,BrandywineGLOBAL Global Income Opportunities Fund Inc.,BrandywineGLOBAL Global Income Opportunities Fund Inc.,NYSE,,Closed-end fund / trust,False,1504545,BrandywineGLOBAL-Global Income Opportunities Fund Inc,,,Unclassified,,,,Nasdaq Trader
 BWIV.U,BWIV-UN,"Blue Water Acquisition Corp. IV Units, each consisting of one","Blue Water Acquisition Corp. IV Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant",NYSE,,Unit,False,2082847,Blue Water Acquisition Corp. IV,6770,Blank Checks,Shell Companies / SPACs,United States,1231,,Nasdaq Trader
@@ -6683,6 +6681,7 @@ CATH,CATH,Global X S&P 500 Catholic Values ETF,Global X S&P 500 Catholic Values 
 CATLR,CATLR,Catalyst Acquisition Corp.,Catalyst Acquisition Corp. - Rights,Nasdaq,Nasdaq Global Market,Right,False,2104391,Catalyst Acquisition Corp.,6770,Blank Checks,Shell Companies / SPACs,United States,1231,Normal,Nasdaq Trader
 CATLU,CATLU,Catalyst Acquisition Corp.,Catalyst Acquisition Corp. - Units,Nasdaq,Nasdaq Global Market,Unit,False,2104391,Catalyst Acquisition Corp.,6770,Blank Checks,Shell Companies / SPACs,United States,1231,Normal,Nasdaq Trader
 CAUG,CAUG,Corgi U.S. Equities 15% Structured Buffer ETF,Corgi U.S. Equities 15% Structured Buffer ETF - August Series,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+CAV,CAV,VanEck California 0-5 Year Muni Ladder ETF,VanEck California 0-5 Year Muni Ladder ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 CAYN,CAYN,Calamos Least-Of Autocallable Income ETF,Calamos Least-Of Autocallable Income ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 CBIL,CBIL,Corgi 3-12 Month T-Bill ETF,Corgi 3-12 Month T-Bill ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 CBLS,CBLS,Clough Hedged Equity ETF,Clough Hedged Equity ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -7092,7 +7091,9 @@ CVSM,CVSM,CresAlta Small and Mid-Cap ETF,CresAlta Small and Mid-Cap ETF,NYSE Arc
 CVY,CVY,Invesco Zacks Multi-Asset Income ETF,Invesco Zacks Multi-Asset Income ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 CWB,CWB,State Street SPDR Bloomberg Convertible Securities ETF,State Street SPDR Bloomberg Convertible Securities ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 CWEB,CWEB,Direxion Daily CSI China Internet Index Bull 2X ETF,Direxion Daily CSI China Internet Index Bull 2X ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+CWEM,CWEM,Causeway Emerging Markets Equity ETF,Causeway Emerging Markets Equity ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 CWI,CWI,State Street SPDR MSCI ACWI ex-US ETF,State Street SPDR MSCI ACWI ex-US ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+CWIE,CWIE,Causeway International Equity ETF,Causeway International Equity ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 CWPD,CWPD,CWP Premium Dividend ETF,CWP Premium Dividend ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 CWPG,CWPG,CWP Premium Growth ETF,CWP Premium Growth ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 CWS,CWS,AdvisorShares Focused Equity ETF,AdvisorShares Focused Equity ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -7376,7 +7377,10 @@ DRMY,DRMY,XFUNDS Memory Income ETF,XFUNDS Memory Income ETF,NYSE Arca,,ETF,False
 DRN,DRN,Direxion Daily Real Estate Bull 3X ETF,Direxion Daily Real Estate Bull 3X ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 DRNZ,DRNZ,REX Drone ETF,REX Drone ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 DRSK,DRSK,Aptus Defined Risk ETF,Aptus Defined Risk ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+DRTG,DRTG,WisdomTree Structured Gold Fund,WisdomTree Structured Gold Fund,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 DRTSW,DRTSW,Alpha Tau Medical Ltd.,Alpha Tau Medical Ltd. - Warrant,Nasdaq,Nasdaq Capital Market,Warrant,False,1871321,Alpha Tau Medical Ltd.,3841,Surgical & Medical Instruments & Apparatus,Health Care,Israel,1231,Normal,Nasdaq Trader
+DRTU,DRTU,WisdomTree Unconstrained Defined Outcome Fund,WisdomTree Unconstrained Defined Outcome Fund,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
+DRTW,DRTW,WisdomTree U.S. Core Defined Outcome Fund,WisdomTree U.S. Core Defined Outcome Fund,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 DRUP,DRUP,GraniteShares Nasdaq Select Disruptors ETF,GraniteShares Nasdaq Select Disruptors ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 DRV,DRV,Direxion Daily Real Estate Bear 3X ETF,Direxion Daily Real Estate Bear 3X ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 DRVR,DRVR,Amplify S&P 500 Dividend Drivers ETF,Amplify S&P 500 Dividend Drivers ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -7394,7 +7398,6 @@ DSTL,DSTL,Distillate U.S. Fundamental Stability & Value ETF,Distillate U.S. Fund
 DSTX,DSTX,Distillate International Fundamental Stability & Value ETF,Distillate International Fundamental Stability & Value ETF,NYSE,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 DSU,DSU,"Blackrock Debt Strategies Fund, Inc.","Blackrock Debt Strategies Fund, Inc. Common Stock",NYSE,,Closed-end fund / trust,False,1051003,"BLACKROCK DEBT STRATEGIES FUND, INC.",,,Unclassified,,,,Nasdaq Trader
 DSX$B,DSX-PB,Diana Shipping Inc. Perpetual Preferred Shares Series B (Marshall Islands),Diana Shipping Inc. Perpetual Preferred Shares Series B (Marshall Islands),NYSE,,Preferred / depositary,False,1318885,DIANA SHIPPING INC.,4412,Deep Sea Foreign Transportation of  Freight,Industrials,Greece,,,Nasdaq Trader
-DSX.W,DSX-WT,Diana Shipping inc. Warrants,Diana Shipping inc. Warrants,NYSE,,Warrant,False,1318885,DIANA SHIPPING INC.,4412,Deep Sea Foreign Transportation of  Freight,Industrials,Greece,,,Nasdaq Trader
 DSYWW,DSYWW,Big Tree Cloud Holdings Limited,Big Tree Cloud Holdings Limited - Warrants,Nasdaq,Nasdaq Capital Market,Warrant,False,1999297,Big Tree Cloud Holdings Ltd,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes),Materials,China,0630,Normal,Nasdaq Trader
 DTAN,DTAN,Sparkline International Intangible Value ETF,Sparkline International Intangible Value ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 DTB,DTB,DTE Energy Company 2020 Series G 4.375% Junior Subordinated Debentures due 2080,DTE Energy Company 2020 Series G 4.375% Junior Subordinated Debentures due 2080,NYSE,,Notes / debt,False,936340,DTE ENERGY CO,4911,Electric Services,Utilities,United States,1231,,Nasdaq Trader
@@ -7447,6 +7450,7 @@ DWLD,DWLD,Davis Select Worldwide ETF,Davis Select Worldwide ETF,Cboe BZX,,ETF,Fa
 DWM,DWM,WisdomTree International Equity Fund,WisdomTree International Equity Fund,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 DWMF,DWMF,WisdomTree International Multifactor Fund,WisdomTree International Multifactor Fund,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 DWSH,DWSH,AdvisorShares Dorsey Wright Short ETF,AdvisorShares Dorsey Wright Short ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
+DWTS,DWTS,"Medium-Term Senior Notes, Series N, REX 3x Inverse Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046","Medium-Term Senior Notes, Series N, REX 3x Inverse Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046",NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 DWUS,DWUS,AdvisorShares Dorsey Wright FSM US Core ETF,AdvisorShares Dorsey Wright FSM US Core ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 DWWN,DWWN,Principal Long Duration ETF,Principal Long Duration ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 DWX,DWX,State Street SPDR S&P International Dividend ETF,State Street SPDR S&P International Dividend ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -7708,6 +7712,7 @@ ETHA,ETHA,iShares Ethereum Trust ETF,iShares Ethereum Trust ETF,Nasdaq,Nasdaq Gl
 ETHB,ETHB,iShares Staked Ethereum Trust ETF,iShares Staked Ethereum Trust ETF,Nasdaq,Nasdaq Global Market,ETF,False,2099103,iShares Staked Ethereum Trust ETF,,,Unclassified,,,Normal,Nasdaq Trader
 ETHD,ETHD,ProShares UltraShort Ether ETF,ProShares UltraShort Ether ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 ETHE,ETHE,Grayscale Ethereum Staking ETF Shares,Grayscale Ethereum Staking ETF Shares,NYSE Arca,,ETF,False,1725210,Grayscale Ethereum Staking ETF,,,Unclassified,,,,Nasdaq Trader
+ETHK,ETHK,3x Ether ETF,3x Ether ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 ETHO,ETHO,Amplify Etho Climate Leadership U.S. ETF,Amplify Etho Climate Leadership U.S. ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 ETHT,ETHT,ProShares Ultra Ether ETF,ProShares Ultra Ether ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 ETHU,ETHU,2x Ether ETF,2x Ether ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -8303,7 +8308,6 @@ GAUG,GAUG,FT Vest U.S. Equity Moderate Buffer ETF,FT Vest U.S. Equity Moderate B
 GAVA,GAVA,Grayscale Avalanche Staking ETF,Grayscale Avalanche Staking ETF,Nasdaq,Nasdaq Global Market,ETF,False,2035053,Grayscale Avalanche Staking ETF,,,Unclassified,,,Normal,Nasdaq Trader
 GBAB,GBAB,Guggenheim Taxable Municipal Bond & Investment Grade Debt Trust,Guggenheim Taxable Municipal Bond & Investment Grade Debt Trust Common Shares of Beneficial Interest,NYSE,,Closed-end fund / trust,False,1495825,Guggenheim Taxable Municipal Bond & Investment Grade Debt Trust,,,Unclassified,,,,Nasdaq Trader
 GBDC,GBDC,"Golub Capital BDC, Inc.","Golub Capital BDC, Inc. - Closed End Fund",Nasdaq,Nasdaq Global Select,Closed-end fund / trust,False,1476765,"GOLUB CAPITAL BDC, Inc.",,,Unclassified,,,Normal,Nasdaq Trader
-GBHI,GBHI,Gabelli High Income ETF,Gabelli High Income ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 GBIL,GBIL,Goldman Sachs Access Treasury 0-1 Year ETF,Goldman Sachs Access Treasury 0-1 Year ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 GBND,GBND,Goldman Sachs Core Bond ETF,Goldman Sachs Core Bond ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 GBTC,GBTC,Grayscale Bitcoin Trust (BTC),Grayscale Bitcoin Trust (BTC),NYSE Arca,,ETF,False,1588489,Grayscale Bitcoin Trust ETF,,,Unclassified,,,,Nasdaq Trader
@@ -8420,6 +8424,7 @@ GLDB,GLDB,IDX Alternative FIAT ETF,IDX Alternative FIAT ETF,Nasdaq,Nasdaq Global
 GLDI,GLDI,"ETRACS Gold Shares Covered Call ETNs due February 2, 2033","ETRACS Gold Shares Covered Call ETNs due February 2, 2033",Nasdaq,Nasdaq Global Market,ETF,False,1053092,CREDIT SUISSE AG,,,Unclassified,,,Normal,Nasdaq Trader
 GLDM,GLDM,SPDR Gold MiniShares Trust,SPDR Gold MiniShares Trust,NYSE Arca,,ETF,False,1618181,World Gold Trust,,,Unclassified,,,,Nasdaq Trader
 GLDN,GLDN,Nicholas Gold Income ETF,Nicholas Gold Income ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+GLDU,GLDU,3x Gold ETF,3x Gold ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 GLDW,GLDW,Roundhill Gold WeeklyPay ETF,Roundhill Gold WeeklyPay ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 GLED.R,GLED-RT,GalaxyEdge Acquisition Corporation Rights to receive one-fourth (1/4) of one,GalaxyEdge Acquisition Corporation Rights to receive one-fourth (1/4) of one ordinary share,NYSE,,Right,False,,,,,Unclassified,,,,Nasdaq Trader
 GLED.U,GLED-UN,"GalaxyEdge Acquisition Corporation Units, each consisting of one","GalaxyEdge Acquisition Corporation Units, each consisting of one Ordinary Share and one Right entitling the holder to receive 1/4th of one ordinary share",NYSE,,Unit,False,2091484,GalaxyEdge Acquisition Corp,6770,Blank Checks,Shell Companies / SPACs,United States,1231,,Nasdaq Trader
@@ -8715,7 +8720,6 @@ HIX,HIX,Western Asset High Income Fund II Inc.,Western Asset High Income Fund II
 HIYY,HIYY,YieldMax HIMS Option Income Strategy ETF,YieldMax HIMS Option Income Strategy ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 HJLY,HJLY,Corgi U.S. Equities 100% Structured Buffer ETF,Corgi U.S. Equities 100% Structured Buffer ETF - July Series,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 HJUN,HJUN,Corgi U.S. Equities 100% Structured Buffer ETF,Corgi U.S. Equities 100% Structured Buffer ETF - June Series,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
-HL$B,HL-PB,Hecla Mining Company Preferred Stock,Hecla Mining Company Preferred Stock,NYSE,,Preferred / depositary,False,719413,HECLA MINING CO/DE/,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),Materials,United States,1231,,Nasdaq Trader
 HLAL,HLAL,Wahed FTSE USA Shariah ETF,Wahed FTSE USA Shariah ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 HLTH,HLTH,Tema Healthcare AI ETF,Tema Healthcare AI ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 HMAY,HMAY,Corgi U.S. Equities 100% Structured Buffer ETF,Corgi U.S. Equities 100% Structured Buffer ETF - May Series,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -8775,6 +8779,7 @@ HVMCU,HVMCU,Highview Merger Corp.,Highview Merger Corp. - Units,Nasdaq,Nasdaq Gl
 HVMCW,HVMCW,Highview Merger Corp.,Highview Merger Corp. - Warrants,Nasdaq,Nasdaq Global Market,Warrant,False,2070602,Highview Merger Corp.,6770,Blank Checks,Shell Companies / SPACs,United States,1231,Normal,Nasdaq Trader
 HWCPZ,HWCPZ,Hancock Whitney Corporation,Hancock Whitney Corporation - 6.25% Subordinated Notes due 2060,Nasdaq,Nasdaq Global Select,Notes / debt,False,750577,HANCOCK WHITNEY CORP,6022,State Commercial Banks,Financials,United States,1231,Normal,Nasdaq Trader
 HWGV,HWGV,Hotchkis & Wiley Global Value Fund,Hotchkis & Wiley Global Value Fund,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
+HWHY,HWHY,Hotchkis & Wiley High Yield Fund,Hotchkis & Wiley High Yield Fund,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 HWIV,HWIV,Hotchkis & Wiley International Value Fund,Hotchkis & Wiley International Value Fund,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 HWMV,HWMV,Hotchkis & Wiley Mid-Cap Value Fund,Hotchkis & Wiley Mid-Cap Value Fund,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 HWO,HWO,Hotchkis & Wiley Opportunities Fund,Hotchkis & Wiley Opportunities Fund,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
@@ -9302,6 +9307,7 @@ JHHY,JHHY,John Hancock High Yield ETF,John Hancock High Yield ETF,NYSE Arca,,ETF
 JHID,JHID,John Hancock International High Dividend ETF,John Hancock International High Dividend ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 JHLN,JHLN,John Hancock Global Senior Loan ETF,John Hancock Global Senior Loan ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 JHMB,JHMB,John Hancock Mortgage-Backed Securities ETF,John Hancock Mortgage-Backed Securities ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+JHMC,JHMC,John Hancock Multi Asset Credit ETF,John Hancock Multi Asset Credit ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 JHMD,JHMD,John Hancock Multifactor Developed International ETF,John Hancock Multifactor Developed International ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 JHML,JHML,John Hancock Multifactor Large Cap ETF,John Hancock Multifactor Large Cap ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 JHMM,JHMM,John Hancock Multifactor Mid Cap ETF,John Hancock Multifactor Mid Cap ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -10094,7 +10100,6 @@ MXE,MXE,"Mexico Equity and Income Fund, Inc. (The)","Mexico Equity and Income Fu
 MXF,MXF,"Mexico Fund, Inc. (The)","Mexico Fund, Inc. (The) Common Stock",NYSE,,Closed-end fund / trust,False,65433,MEXICO FUND INC,,,Unclassified,,,,Nasdaq Trader
 MXI,MXI,iShares Global Materials ETF,iShares Global Materials ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 MXLL,MXLL,Leverage Shares 2X Long MXL Daily ETF,Leverage Shares 2X Long MXL Daily ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
-MYCF,MYCF,State Street My2026 Corporate Bond ETF,State Street My2026 Corporate Bond ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 MYCG,MYCG,State Street My2027 Corporate Bond ETF,State Street My2027 Corporate Bond ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 MYCH,MYCH,State Street My2028 Corporate Bond ETF,State Street My2028 Corporate Bond ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 MYCI,MYCI,State Street My2029 Corporate Bond ETF,State Street My2029 Corporate Bond ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
@@ -10113,7 +10118,6 @@ MYHE,MYHE,State Street My2031 High Yield Corporate Bond ETF,State Street My2031 
 MYHF,MYHF,State Street My2032 High Yield Corporate Bond ETF,State Street My2032 High Yield Corporate Bond ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 MYI,MYI,"Blackrock MuniYield Quality Fund III, Inc","Blackrock MuniYield Quality Fund III, Inc Common Stock",NYSE,,Closed-end fund / trust,False,883412,"BLACKROCK MUNIYIELD QUALITY FUND III, INC.",,,Unclassified,,,,Nasdaq Trader
 MYLD,MYLD,Cambria Micro and SmallCap Shareholder Yield ETF,Cambria Micro and SmallCap Shareholder Yield ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
-MYMF,MYMF,State Street My2026 Municipal Bond ETF,State Street My2026 Municipal Bond ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 MYMG,MYMG,State Street My2027 Municipal Bond ETF,State Street My2027 Municipal Bond ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 MYMH,MYMH,State Street My2028 Municipal Bond ETF,State Street My2028 Municipal Bond ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 MYMI,MYMI,State Street My2029 Municipal Bond ETF,State Street My2029 Municipal Bond ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
@@ -10141,6 +10145,7 @@ NANR,NANR,State Street SPDR S&P North American Natural Resources ETF,State Stree
 NAPR,NAPR,Innovator Growth-100 Power Buffer ETF,Innovator Growth-100 Power Buffer ETF - April,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 NASA,NASA,Tema Space Innovators ETF,Tema Space Innovators ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 NATO,NATO,Themes Transatlantic Defense ETF,Themes Transatlantic Defense ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
+NATX,NATX,3x Natural Gas ETF,3x Natural Gas ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 NAUG,NAUG,Innovator Growth-100 Power Buffer ETF,Innovator Growth-100 Power Buffer ETF - August,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 NAZ,NAZ,Nuveen Arizona Quality Municipal Income Fund,Nuveen Arizona Quality Municipal Income Fund Common Stock,NYSE,,Closed-end fund / trust,False,892992,NUVEEN ARIZONA QUALITY MUNICIPAL INCOME FUND,,,Unclassified,,,,Nasdaq Trader
 NBB,NBB,Nuveen Taxable Municipal Income Fund,Nuveen Taxable Municipal Income Fund Common Shares of Beneficial Interest,NYSE,,Closed-end fund / trust,False,1478888,Nuveen Taxable Municipal Income Fund,,,Unclassified,,,,Nasdaq Trader
@@ -10402,6 +10407,7 @@ NYF,NYF,iShares New York Muni Bond ETF,iShares New York Muni Bond ETF,NYSE Arca,
 NYM,NYM,AB New York Intermediate Municipal ETF,AB New York Intermediate Municipal ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 NYNY,NYNY,Corgi NYC Based ETF,Corgi NYC Based ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 NYSX,NYSX,Global X NYSE 100 ETF,Global X NYSE 100 ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+NYV,NYV,VanEck New York 0-5 Year Muni Ladder ETF,VanEck New York 0-5 Year Muni Ladder ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 NYYY,NYYY,xETFs NVDA Daily Income ETF,xETFs NVDA Daily Income ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 NZAC,NZAC,State Street SPDR MSCI ACWI Climate Paris Aligned ETF,State Street SPDR MSCI ACWI Climate Paris Aligned ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 NZF,NZF,Nuveen Municipal Credit Income Fund,Nuveen Municipal Credit Income Fund,NYSE,,Closed-end fund / trust,False,1137887,Nuveen Municipal Credit Income Fund,,,Unclassified,,,,Nasdaq Trader
@@ -10475,6 +10481,7 @@ OILD,OILD,MicroSectors Oil & Gas Exp. & Prod. -3x Inverse Leveraged ETN,MicroSec
 OILK,OILK,ProShares K-1 Free Crude Oil ETF,ProShares K-1 Free Crude Oil ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 OILT,OILT,Texas Capital Texas Oil Index ETF,Texas Capital Texas Oil Index ETF,Other US exchange (F),,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 OILU,OILU,MicroSectors Oil & Gas Exp. & Prod. 3x Leveraged ETN,MicroSectors Oil & Gas Exp. & Prod. 3x Leveraged ETN,NYSE Arca,,ETF,False,927971,BANK OF MONTREAL /CAN/,6029,"Commercial Banks, NEC",Financials,"Ontario, Canada",1031,,Nasdaq Trader
+OILY,OILY,3x Crude Oil ETF,3x Crude Oil ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 OIMAU,OIMAU,OneIM Acquisition Corp.,OneIM Acquisition Corp. - Units,Nasdaq,Nasdaq Global Market,Unit,False,2088325,OneIM Acquisition Corp.,6770,Blank Checks,Shell Companies / SPACs,United States,1231,Normal,Nasdaq Trader
 OIMAW,OIMAW,OneIM Acquisition Corp.,OneIM Acquisition Corp. - Warrant,Nasdaq,Nasdaq Global Market,Warrant,False,2088325,OneIM Acquisition Corp.,6770,Blank Checks,Shell Companies / SPACs,United States,1231,Normal,Nasdaq Trader
 OIOWW,OIOWW,OIO Group,OIO Group - Warrants,Nasdaq,Nasdaq Capital Market,Warrant,False,1957538,OIO Group,4953,Refuse Systems,Utilities,Singapore,,Normal,Nasdaq Trader
@@ -10879,6 +10886,7 @@ PRAM,PRAM,Defiance Memory & Photonics ETF,Defiance Memory & Photonics ETF,Cboe B
 PRAY,PRAY,FIS Christian Stock Fund,FIS Christian Stock Fund,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 PRCS,PRCS,Parnassus Core Select ETF,Parnassus Core Select ETF,NYSE,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 PREF,PREF,Principal Spectrum Preferred Securities Active ETF,Principal Spectrum Preferred Securities Active ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+PREI,PREI,PGIM US Real Estate ETF,PGIM US Real Estate ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 PRENW,PRENW,Prenetics Global Limited,Prenetics Global Limited - Warrant,Nasdaq,Nasdaq Capital Market,Warrant,False,1876431,Prenetics Global Ltd,2834,Pharmaceutical Preparations,Health Care,Hong Kong,1231,Normal,Nasdaq Trader
 PRF,PRF,Invesco RAFI US 1000 ETF,Invesco RAFI US 1000 ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 PRFD,PRFD,PIMCO Preferred and Capital Securities Active Exchange-Traded Fund,PIMCO Preferred and Capital Securities Active Exchange-Traded Fund,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -11038,6 +11046,7 @@ QBTZ,QBTZ,Defiance Daily Target 2x Short QBTS ETF,Defiance Daily Target 2x Short
 QBUF,QBUF,Innovator Nasdaq-100 10 Buffer ETF Quarterly,Innovator Nasdaq-100 10 Buffer ETF Quarterly,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 QBUL,QBUL,TrueShares Quarterly Bull Hedge ETF,TrueShares Quarterly Bull Hedge ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 QBY,QBY,GraniteShares YieldBoost QBTS ETF,GraniteShares YieldBoost QBTS ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
+QC,QC,Roundhill Quantum Computing ETF,Roundhill Quantum Computing ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 QCAP,QCAP,FT Vest Nasdaq-100 Conservative Buffer ETF,FT Vest Nasdaq-100 Conservative Buffer ETF - April,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 QCJA,QCJA,FT Vest Nasdaq-100 Conservative Buffer ETF,FT Vest Nasdaq-100 Conservative Buffer ETF - January,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 QCJL,QCJL,FT Vest Nasdaq-100 Conservative Buffer ETF,FT Vest Nasdaq-100 Conservative Buffer ETF - July,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -11740,6 +11749,7 @@ SLRC,SLRC,SLR Investment Corp.,SLR Investment Corp. - Closed End Fund,Nasdaq,Nas
 SLTY,SLTY,YieldMax Ultra Short Option Income Strategy ETF,YieldMax Ultra Short Option Income Strategy ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 SLV,SLV,iShares Silver Trust,iShares Silver Trust,NYSE Arca,,ETF,False,1330568,iShares Silver Trust,,,Unclassified,,,,Nasdaq Trader
 SLVI,SLVI,NEOS Silver High Income ETF,NEOS Silver High Income ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+SLVK,SLVK,3x Silver ETF,3x Silver ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 SLVO,SLVO,"ETRACS Silver Shares Covered Call ETNs due April 21, 2033","ETRACS Silver Shares Covered Call ETNs due April 21, 2033",Nasdaq,Nasdaq Global Market,ETF,False,1053092,CREDIT SUISSE AG,,,Unclassified,,,Normal,Nasdaq Trader
 SLVP,SLVP,iShares MSCI Global Silver and Metals Miners ETF,iShares MSCI Global Silver and Metals Miners ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 SLVR,SLVR,Sprott Silver Miners & Physical Silver ETF,Sprott Silver Miners & Physical Silver ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
@@ -12003,6 +12013,7 @@ STRF,STRF,Strategy Inc,Strategy Inc - 10.00% Series A Perpetual Strife Preferred
 STRK,STRK,Strategy Inc,Strategy Inc - 8.00% Series A Perpetual Strike Preferred Stock,Nasdaq,Nasdaq Global Select,Preferred / depositary,False,1050446,Strategy Inc,6199,Finance Services,Financials,United States,1231,Normal,Nasdaq Trader
 STRN,STRN,SMART Trend 25 ETF,SMART Trend 25 ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 STRRP,STRRP,"Star Equity Holdings, Inc.","Star Equity Holdings, Inc. - 10% Series A Cumulative Perpetual Preferred Stock",Nasdaq,Nasdaq Global Select,Preferred / depositary,False,1210708,"Star Equity Holdings, Inc.",7363,Services-Help Supply Services,Industrials,United States,1231,Normal,Nasdaq Trader
+STSY,STSY,iShares Systematic Treasury Active ETF,iShares Systematic Treasury Active ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 STT$G,STT-PG,"State Street Corporation Depositary shares, each representing a 1/4,000th ownership interest in a share of Fixed-to-Floating Rate Non-Cumulative","State Street Corporation Depositary shares, each representing a 1/4,000th ownership interest in a share of Fixed-to-Floating Rate Non-Cumulative",NYSE,,Preferred / depositary,False,93751,STATE STREET CORP,6022,State Commercial Banks,Financials,United States,1231,,Nasdaq Trader
 STXD,STXD,Strive 1000 Dividend Growth ETF,Strive 1000 Dividend Growth ETF,NYSE,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 STXE,STXE,Strive Emerging Markets Ex-China ETF,Strive Emerging Markets Ex-China ETF,NYSE,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -12613,6 +12624,7 @@ UUUG,UUUG,Leverage Shares 2X Long UUUU Daily ETF,Leverage Shares 2X Long UUUU Da
 UVIX,UVIX,2x Long VIX Futures ETF,2x Long VIX Futures ETF,Cboe BZX,,ETF,False,1793497,VS Trust,,,Unclassified,,,,Nasdaq Trader
 UVXY,UVXY,ProShares Ultra VIX Short Term Futures ETF,ProShares Ultra VIX Short Term Futures ETF,Cboe BZX,,ETF,False,1415311,ProShares Trust II,,,Unclassified,,,,Nasdaq Trader
 UWM,UWM,ProShares Ultra Russell2000,ProShares Ultra Russell2000,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+UWTU,UWTU,"Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046","Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046",NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 UX,UX,Roundhill Uranium ETF,Roundhill Uranium ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 UXAP,UXAP,FT Vest U.S. Equity Uncapped Accelerator ETF,FT Vest U.S. Equity Uncapped Accelerator ETF - April,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 UXI,UXI,ProShares Ultra Industrials,ProShares Ultra Industrials,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -12819,6 +12831,7 @@ VUSB,VUSB,Vanguard Ultra-Short Bond ETF,Vanguard Ultra-Short Bond ETF,Cboe BZX,,
 VUSE,VUSE,Vident U.S. Equity Strategy ETF,Vident U.S. Equity Strategy ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 VUSG,VUSG,Vanguard Wellington U.S. Growth Active ETF,Vanguard Wellington U.S. Growth Active ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 VUSI,VUSI,Voya Ultra Short Income ETF,Voya Ultra Short Income ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+VUSM,VUSM,Vanguard U.S. Small-Mid Cap Active ETF,Vanguard U.S. Small-Mid Cap Active ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 VUSV,VUSV,Vanguard Wellington U.S. Value Active ETF,Vanguard Wellington U.S. Value Active ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 VV,VV,Vanguard Morningstar Large-Cap ETF,Vanguard Morningstar Large-Cap ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 VVPL,VVPL,Vulcan Value Partners ETF,Vulcan Value Partners ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -12921,6 +12934,7 @@ WOMN,WOMN,Impact Shares Women's Empowerment ETF,Impact Shares Women's Empowermen
 WOOD,WOOD,iShares Global Timber & Forestry ETF,iShares Global Timber & Forestry ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 WPAC.R,WPAC-RT,"White Pearl Acquisition Corp. Rights, each right entitles the holder to receive one-fifth of one","White Pearl Acquisition Corp. Rights, each right entitles the holder to receive one-fifth of one Class A ordinary share upon consummation of the initial business combination",NYSE,,Right,False,,,,,Unclassified,,,,Nasdaq Trader
 WPAC.U,WPAC-UN,"White Pearl Acquisition Corp. Units, each consisting of one","White Pearl Acquisition Corp. Units, each consisting of one Class A ordinary share and one right to receive one-fifth (1/5) of one Class A ordinary share",NYSE,,Unit,False,2081536,White Pearl Acquisition Corp.,6770,Blank Checks,Shell Companies / SPACs,United States,1231,,Nasdaq Trader
+WQLC,WQLC,Wermers Quantitative U.S. Large Cap ETF,Wermers Quantitative U.S. Large Cap ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 WQTM,WQTM,WisdomTree Quantum Computing Fund,WisdomTree Quantum Computing Fund,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 WR,WR,Corgi U.S. War Machine ETF,Corgi U.S. War Machine ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 WRB$E,WRB-PE,W.R. Berkley Corporation 5.70% Subordinated Debentures due 2058,W.R. Berkley Corporation 5.70% Subordinated Debentures due 2058,NYSE,,Preferred / depositary,False,11544,BERKLEY W R CORP,6331,"Fire, Marine & Casualty Insurance",Financials,United States,1231,,Nasdaq Trader
