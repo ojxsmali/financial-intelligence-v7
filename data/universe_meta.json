@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-11T04:27:40+00:00",
-  "nasdaq_file_created": "1210202621:31",
-  "other_file_created": "1210202621:31",
-  "total_securities": 13290,
+  "built_at": "2026-12-12T04:16:07+00:00",
+  "nasdaq_file_created": "1211202618:01",
+  "other_file_created": "1211202618:01",
+  "total_securities": 13292,
   "companies": 5580,
   "with_cik": 7566,
   "by_exchange": {
-    "Nasdaq": 5594,
+    "Nasdaq": 5596,
     "NYSE": 2858,
     "NYSE Arca": 2794,
     "Cboe BZX": 1710,
@@ -15,7 +15,7 @@
     "Other US exchange (F)": 13
   },
   "by_type": {
-    "ETF": 5888,
+    "ETF": 5890,
     "Common stock": 4224,
     "ADR / foreign issuer": 1356,
     "Preferred / depositary": 499,
