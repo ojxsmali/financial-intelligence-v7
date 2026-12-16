@@ -2951,6 +2951,7 @@ LINE,LINE,"Lineage, Inc.","Lineage, Inc. - Common Stock",Nasdaq,Nasdaq Global Se
 LINK,LINK,"Interlink Electronics, Inc.","Interlink Electronics, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,828146,INTERLINK ELECTRONICS INC,3577,"Computer Peripheral Equipment, NEC",Technology,United States,1231,Normal,Nasdaq Trader
 LION,LION,Lionsgate Studios Corp,Lionsgate Studios Corp Common Shares,NYSE,,ADR / foreign issuer,True,2052959,Lionsgate Studios Corp.,7812,Services-Motion Picture & Video Tape Production,Communication Services,"British Columbia, Canada",0331,,Nasdaq Trader
 LIQT,LIQT,"LiqTech International, Inc.","LiqTech International, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,ADR / foreign issuer,True,1307579,LIQTECH INTERNATIONAL INC,3590,Misc Industrial & Commercial Machinery & Equipment,Industrials,Denmark,1231,Deficient,Nasdaq Trader
+LIS,LIS,LIS Technologies Inc.,LIS Technologies Inc. - Common Stock,Nasdaq,Nasdaq Capital Market,Common stock,True,1973276,LIS Technologies Inc,2810,Industrial Inorganic Chemicals,Materials,United States,1231,Normal,Nasdaq Trader
 LITB,LITB,"LightInTheBox Holding Co., Ltd.","LightInTheBox Holding Co., Ltd. American Depositary Shares, each representing twelve ordinary shares",NYSE,,ADR / foreign issuer,True,1523836,"LightInTheBox Holding Co., Ltd.",5961,Retail-Catalog & Mail-Order Houses,Consumer Discretionary,Singapore,,,Nasdaq Trader
 LITE,LITE,Lumentum Holdings Inc.,Lumentum Holdings Inc. - Common Stock,Nasdaq,Nasdaq Global Select,Common stock,True,1633978,Lumentum Holdings Inc.,3669,"Communications Equipment, NEC",Technology,United States,0627,Normal,Nasdaq Trader
 LITS,LITS,"Lite Strategy, Inc.","Lite Strategy, Inc. - Common Stock",Nasdaq,Nasdaq Capital Market,Common stock,True,1262104,"Lite Strategy, Inc.",6199,Finance Services,Financials,United States,0630,Normal,Nasdaq Trader
@@ -5595,6 +5596,7 @@ AACPU,AACPU,Apogee Acquisition Corp,Apogee Acquisition Corp - Units,Nasdaq,Nasda
 AACPW,AACPW,Apogee Acquisition Corp,Apogee Acquisition Corp - Warrant,Nasdaq,Nasdaq Global Market,Warrant,False,2102123,Apogee Acquisition Corp,6770,Blank Checks,Shell Companies / SPACs,United States,1231,Normal,Nasdaq Trader
 AADR,AADR,AdvisorShares Dorsey Wright ADR ETF,AdvisorShares Dorsey Wright ADR ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 AAEQ,AAEQ,Alpha Architect US Equity 2 ETF,Alpha Architect US Equity 2 ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
+AAIB,AAIB,Direxion AAPL Defined Income Boost ETF,Direxion AAPL Defined Income Boost ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 AALG,AALG,Leverage Shares 2X Long AAL Daily ETF,Leverage Shares 2X Long AAL Daily ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 AAOG,AAOG,Leverage Shares 2X Long AAOI Daily ETF,Leverage Shares 2X Long AAOI Daily ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 AAOX,AAOX,Tradr 2X Long AAOI Daily ETF,Tradr 2X Long AAOI Daily ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -5874,6 +5876,7 @@ AMGR,AMGR,Amana Growth ETF,Amana Growth ETF,Nasdaq,Nasdaq Global Market,ETF,Fals
 AMH$G,AMH-PG,American Homes 4 Rent Series G cumulative redeemable perpetual preferred,American Homes 4 Rent Series G cumulative redeemable perpetual preferred shares of beneficial interest,NYSE,,Preferred / depositary,False,1562401,American Homes 4 Rent,6798,Real Estate Investment Trusts,Real Estate,United States,1231,,Nasdaq Trader
 AMH$H,AMH-PH,American Homes 4 Rent Series H cumulative redeemable perpetual Preferred,American Homes 4 Rent Series H cumulative redeemable perpetual Preferred Shares of Beneficial Interest,NYSE,,Preferred / depositary,False,1562401,American Homes 4 Rent,6798,Real Estate Investment Trusts,Real Estate,United States,1231,,Nasdaq Trader
 AMHI,AMHI,American Beacon Aberdeen Municipal High Income ETF,American Beacon Aberdeen Municipal High Income ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+AMIB,AMIB,Direxion AMZN Defined Income Boost ETF,Direxion AMZN Defined Income Boost ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 AMID,AMID,Argent Mid Cap ETF,Argent Mid Cap ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 AMJB,AMJB,Alerian MLP Index ETN,Alerian MLP Index ETN,NYSE Arca,,ETF,False,19617,JPMORGAN CHASE & CO,6021,National Commercial Banks,Financials,United States,1231,,Nasdaq Trader
 AMKL,AMKL,Defiance Daily Target 2X Long AMKR ETF,Defiance Daily Target 2X Long AMKR ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -6268,6 +6271,7 @@ BEP$A,BEP-PA,Brookfield Renewable Partners L.P. 5.25%,"Brookfield Renewable Part
 BEPH,BEPH,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,NYSE,,Notes / debt,False,1533232,Brookfield Renewable Partners L.P.,,,Unclassified,,,,Nasdaq Trader
 BEPI,BEPI,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes,NYSE,,Notes / debt,False,1533232,Brookfield Renewable Partners L.P.,,,Unclassified,,,,Nasdaq Trader
 BEPJ,BEPJ,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes,NYSE,,Notes / debt,False,1533232,Brookfield Renewable Partners L.P.,,,Unclassified,,,,Nasdaq Trader
+BERK,BERK,VistaShares Berkshire Select ETF,VistaShares Berkshire Select ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 BERZ,BERZ,MicroSectors FANG & Innovation -3x Inverse Leveraged ETN,MicroSectors FANG & Innovation -3x Inverse Leveraged ETN,NYSE Arca,,ETF,False,927971,BANK OF MONTREAL /CAN/,6029,"Commercial Banks, NEC",Financials,"Ontario, Canada",1031,,Nasdaq Trader
 BESF,BESF,Bastion Energy ETF,Bastion Energy ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 BESO,BESO,GSR Crypto Core3 ETF,GSR Crypto Core3 ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
@@ -9274,6 +9278,7 @@ JDOC,JDOC,JPMorgan Healthcare Leaders ETF,JPMorgan Healthcare Leaders ETF,Nasdaq
 JDST,JDST,Direxion Daily Junior Gold Miners Index Bear 2X ETF,Direxion Daily Junior Gold Miners Index Bear 2X ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 JDVI,JDVI,John Hancock Disciplined Value International Select ETF,John Hancock Disciplined Value International Select ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 JDVL,JDVL,John Hancock Disciplined Value Select ETF,John Hancock Disciplined Value Select ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+JDVM,JDVM,John Hancock Disciplined Value Mid Cap Select ETF,John Hancock Disciplined Value Mid Cap Select ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 JEDI,JEDI,Defiance Drone and Modern Warfare ETF,Defiance Drone and Modern Warfare ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 JELH,JELH,Janus Henderson Equity Linked High Income ETF,Janus Henderson Equity Linked High Income ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 JELM,JELM,Janus Henderson Equity Linked Moderate Income ETF,Janus Henderson Equity Linked Moderate Income ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -9415,6 +9420,7 @@ JVAL,JVAL,JPMorgan U.S. Value Factor ETF,JPMorgan U.S. Value Factor ETF,NYSE Arc
 JXI,JXI,iShares Global Utilities ETF,iShares Global Utilities ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 JXN$A,JXN-PA,"Jackson Financial Inc. Depositary Shares, each representing a 1/1,000th interest in a share of Fixed-Rate Reset Noncumulative Perpetual Preferred Stock, Series A","Jackson Financial Inc. Depositary Shares, each representing a 1/1,000th interest in a share of Fixed-Rate Reset Noncumulative Perpetual Preferred Stock, Series A",NYSE,,Preferred / depositary,False,1822993,Jackson Financial Inc.,6311,Life Insurance,Financials,United States,1231,,Nasdaq Trader
 JXX,JXX,Janus Henderson Transformational Growth ETF,Janus Henderson Transformational Growth ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+KACQ.U,KACQ-UN,"Kartoon Studios Acquisition Corp. Units, each consisting of one","Kartoon Studios Acquisition Corp. Units, each consisting of one Class A ordinary share and one redeemable warrant",NYSE,,Unit,False,,,,,Unclassified,,,,Nasdaq Trader
 KAIT,KAIT,KraneShares Asia AI Technology ETF,KraneShares Asia AI Technology ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 KAMO,KAMO,Kensington Credit Opportunities ETF,Kensington Credit Opportunities ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 KAPR,KAPR,Innovator U.S. Small Cap Power Buffer ETF,Innovator U.S. Small Cap Power Buffer ETF - April,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -10015,6 +10021,7 @@ MSFU,MSFU,Direxion Daily MSFT Bull 2X ETF,Direxion Daily MSFT Bull 2X ETF,Nasdaq
 MSFW,MSFW,Roundhill MSFT WeeklyPay ETF,Roundhill MSFT WeeklyPay ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 MSFX,MSFX,T-Rex 2X Long Microsoft Daily Target ETF,T-Rex 2X Long Microsoft Daily Target ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 MSFY,MSFY,Kurv Yield Premium Strategy Microsoft (MSFT) ETF,Kurv Yield Premium Strategy Microsoft (MSFT) ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+MSIB,MSIB,Direxion MSFT Defined Income Boost ETF,Direxion MSFT Defined Income Boost ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 MSIF,MSIF,"MSC Income Fund, Inc.","MSC Income Fund, Inc. Common Stock",NYSE,,Closed-end fund / trust,False,1535778,"MSC INCOME FUND, INC.",,,Unclassified,,,,Nasdaq Trader
 MSIX,MSIX,Corgi MSI 2x Daily ETF,Corgi MSI 2x Daily ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 MSLC,MSLC,Morgan Stanley Pathway Large Cap Equity ETF,Morgan Stanley Pathway Large Cap Equity ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -10052,6 +10059,7 @@ MTBA,MTBA,Simplify MBS ETF,Simplify MBS ETF,NYSE Arca,,ETF,False,,,,,Unclassifie
 MTEKW,MTEKW,Maris-Tech Ltd.,Maris-Tech Ltd. - Warrants,Nasdaq,Nasdaq Capital Market,Warrant,False,1872964,Maris Tech Ltd.,3669,"Communications Equipment, NEC",Technology,Israel,1231,Normal,Nasdaq Trader
 MTGG,MTGG,MayTech Global Growth ETF,MayTech Global Growth ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 MTGP,MTGP,WisdomTree Mortgage Plus Bond Fund,WisdomTree Mortgage Plus Bond Fund,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+MTLX,MTLX,Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF,Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 MTNE.U,MTNE-UN,"CH4 Natural Solutions Corporation Units, each consisting of one","CH4 Natural Solutions Corporation Units, each consisting of one Class A ordinary share and one-half of one Warrant",NYSE,,Unit,False,2044817,CH4 Natural Solutions Corp,6770,Blank Checks,Shell Companies / SPACs,United States,1231,,Nasdaq Trader
 MTNE.W,MTNE-WT,"CH4 Natural Solutions Corporation Warrants, each whole warrant exercisable for one","CH4 Natural Solutions Corporation Warrants, each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50 per share",NYSE,,Warrant,False,2044817,CH4 Natural Solutions Corp,6770,Blank Checks,Shell Companies / SPACs,United States,1231,,Nasdaq Trader
 MTRA,MTRA,Invesco International Growth Focus ETF,Invesco International Growth Focus ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -12084,6 +12092,7 @@ TAFM,TAFM,AB Tax-Aware Intermediate Municipal ETF,AB Tax-Aware Intermediate Muni
 TAGG,TAGG,T. Rowe Price QM U.S. Bond ETF,T. Rowe Price QM U.S. Bond ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 TAGS,TAGS,Teucrium Agricultural Fund ETV,Teucrium Agricultural Fund ETV,NYSE Arca,,ETF,False,1471824,Teucrium Commodity Trust,,,Unclassified,,,,Nasdaq Trader
 TAIL,TAIL,Cambria Tail Risk ETF,Cambria Tail Risk ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+TAIV,TAIV,Transamerica International Equity Active ETF,Transamerica International Equity Active ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 TAJX,TAJX,Corgi India 2x Daily ETF,Corgi India 2x Daily ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 TALV,TALV,Transamerica Large Value Active ETF,Transamerica Large Value Active ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 TAN,TAN,Invesco Solar ETF,Invesco Solar ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
@@ -13003,6 +13012,7 @@ XCBEW,XCBEW,X3 Acquisition Corp. Ltd.,X3 Acquisition Corp. Ltd. - Warrant,Nasdaq
 XCCC,XCCC,BondBloxx CCC-Rated USD High Yield Corporate Bond ETF,BondBloxx CCC-Rated USD High Yield Corporate Bond ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 XCEM,XCEM,Columbia EM Core ex-China ETF,Columbia EM Core ex-China ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 XCHG,XCHG,AB US Equity ETF,AB US Equity ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
+XCLO,XCLO,PGIM Investment Grade CLO ETF,PGIM Investment Grade CLO ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 XCNY,XCNY,State Street SPDR S&P Emerging Markets ex-China ETF,State Street SPDR S&P Emerging Markets ex-China ETF,Nasdaq,Nasdaq Global Market,ETF,False,,,,,Unclassified,,,Normal,Nasdaq Trader
 XCOM,XCOM,Corgi All Commodities 2x Daily ETF,Corgi All Commodities 2x Daily ETF,Cboe BZX,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
 XCOR,XCOR,FundX ETF,FundX ETF,NYSE Arca,,ETF,False,,,,,Unclassified,,,,Nasdaq Trader
