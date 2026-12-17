@@ -1,30 +1,30 @@
 {
-  "built_at": "2026-12-16T20:19:15+00:00",
-  "nasdaq_file_created": "1216202614:01",
-  "other_file_created": "1216202614:01",
-  "total_securities": 13297,
+  "built_at": "2026-12-17T17:14:22+00:00",
+  "nasdaq_file_created": "1217202612:11",
+  "other_file_created": "1217202612:11",
+  "total_securities": 13281,
   "companies": 5579,
-  "with_cik": 7570,
+  "with_cik": 7568,
   "by_exchange": {
-    "Nasdaq": 5585,
-    "NYSE": 2840,
-    "NYSE Arca": 2814,
-    "Cboe BZX": 1724,
+    "Nasdaq": 5582,
+    "NYSE": 2842,
+    "NYSE Arca": 2809,
+    "Cboe BZX": 1711,
     "NYSE American": 307,
-    "Texas Stock Exchange": 14,
-    "Other US exchange (F)": 13
+    "Other US exchange (F)": 16,
+    "Texas Stock Exchange": 14
   },
   "by_type": {
-    "ETF": 5900,
+    "ETF": 5887,
     "Common stock": 4222,
     "ADR / foreign issuer": 1357,
     "Preferred / depositary": 497,
-    "Warrant": 409,
+    "Warrant": 408,
     "Unit": 312,
     "Closed-end fund / trust": 312,
     "Notes / debt": 152,
     "Right": 121,
-    "ETN": 15
+    "ETN": 13
   },
   "sources": [
     "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
