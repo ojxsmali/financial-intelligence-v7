@@ -982,7 +982,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 887905,LTC PROPERTIES INC,6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,MD,1231,operating,Large accelerated filer,2
 887936,"FTI CONSULTING, INC",8742,Services-Management Consulting Services,07 Trade & Services,United States,MD,1231,operating,Large accelerated filer,2
 888491,OMEGA HEALTHCARE INVESTORS INC,6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,MD,1231,operating,Large accelerated filer,2
-888721,TRINITY BIOTECH PLC,2835,In Vitro & In Vivo Diagnostic Substances,03 Life Sciences,Ireland,L2,1231,other,Non-accelerated filer,2
 888746,UNITED BREWERIES CO INC,2082,Malt Beverages,04 Manufacturing,Chile,,1231,other,Large accelerated filer,2
 889132,POSCO HOLDINGS INC.,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",04 Manufacturing,"Korea, Republic of",,1231,other,Large accelerated filer,2
 889331,LITTELFUSE INC /DE,3613,Switchgear & Switchboard Apparatus,04 Manufacturing,United States,DE,1226,operating,Large accelerated filer,2
@@ -2193,7 +2192,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1385157,TE Connectivity plc,5065,"Wholesale-Electronic Parts & Equipment, NEC",07 Trade & Services,Ireland,,0925,operating,Large accelerated filer,2
 1385280,"Cinemark Holdings, Inc.",7830,Services-Motion Picture Theaters,07 Trade & Services,United States,DE,1231,operating,Large accelerated filer,2
 1385613,"GREENLIGHT CAPITAL RE, LTD.",6331,"Fire, Marine & Casualty Insurance",02 Finance,Cayman Islands,,1231,operating,Accelerated filer,2
-1385818,"AYTU BIOPHARMA, INC",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,0630,operating,Non-accelerated filer<br>Smaller reporting company,2
 1385849,ENERGY FUELS INC,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),01 Energy & Transportation,United States,A6,1231,operating,Large accelerated filer,2
 1386278,GREEN DOT CORP,6199,Finance Services,02 Finance,United States,DE,1231,operating,Accelerated filer,2
 1386301,"Research Solutions, Inc.",7389,"Services-Business Services, NEC",07 Trade & Services,United States,NV,0630,operating,Non-accelerated filer<br>Smaller reporting company,2
@@ -2294,7 +2292,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1417926,"INVO Fertility, Inc.",3841,Surgical & Medical Instruments & Apparatus,08 Industrial Applications and Services,United States,NV,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1418121,"Apple Hospitality REIT, Inc.",6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,VA,1231,operating,Large accelerated filer,2
 1418135,Keurig Dr Pepper Inc.,2080,Beverages,04 Manufacturing,United States,DE,1231,operating,Large accelerated filer,2
-1418819,Iridium Communications Inc.,4899,"Communications Services, NEC",06 Technology,United States,DE,1231,operating,Large accelerated filer,2
 1419275,"RTB Digital, Inc.",8742,Services-Management Consulting Services,07 Trade & Services,United States,NV,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1419536,Capital Bancorp Inc,6021,National Commercial Banks,02 Finance,United States,MD,1231,operating,Accelerated filer,2
 1419554,Bone Biologics Corp,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",08 Industrial Applications and Services,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
@@ -5520,4 +5517,5 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2152859,Navigator Gas plc,4412,Deep Sea Foreign Transportation of  Freight,01 Energy & Transportation,United Kingdom,X0,1231,other,,2
 2153598,Frazier Life Sciences Acquisition Corp. II,6770,Blank Checks,01 Energy & Transportation,United States,E9,1231,other,<br>Emerging growth company,2
 2155396,Brookfield Infrastructure Partners Inc.,4923,Natural Gas Transmisison & Distribution,01 Energy & Transportation,United States,A1,1231,other,,2
+2160342,Fairmount Biotech Opportunities Corp.,6770,Blank Checks,07 Trade & Services,United States,DE,1231,other,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 2161815,Brookfield Corp Ltd.,6512,Opeators of  Nonresidential Buildings,05 Real Estate & Construction,United States,D0,1231,other,,2
