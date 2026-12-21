@@ -348,7 +348,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 95029,STURM RUGER & CO INC,3480,"Ordnance & Accessories, (No Vehicles/Guided Missiles)",04 Manufacturing,United States,DE,1231,operating,Large accelerated filer,2
 95574,"SUPERIOR GROUP OF COMPANIES, INC.",2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,04 Manufacturing,United States,FL,1231,operating,Accelerated filer<br>Smaller reporting company,2
 95953,ASCENT INDUSTRIES CO.,2800,Chemicals & Allied Products,08 Industrial Applications and Services,United States,DE,1231,operating,Accelerated filer<br>Smaller reporting company,2
-96021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,07 Trade & Services,United States,DE,0703,operating,Large accelerated filer,2
 96223,Jefferies Financial Group Inc.,6211,"Security Brokers, Dealers & Flotation Companies",02 Finance,United States,NY,1130,operating,Large accelerated filer,2
 96536,"TAYLOR DEVICES, INC.",3569,"General Industrial Machinery & Equipment, NEC",06 Technology,United States,NY,0531,operating,Non-accelerated filer<br>Smaller reporting company,2
 96869,TEJON RANCH CO,6500,Real Estate,05 Real Estate & Construction,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
@@ -1038,6 +1037,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 899751,TITAN INTERNATIONAL INC,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",04 Manufacturing,United States,IL,1231,operating,Accelerated filer,2
 899923,MYRIAD GENETICS INC,2835,In Vitro & In Vivo Diagnostic Substances,03 Life Sciences,United States,DE,1231,operating,Accelerated filer,2
 900075,COPART INC,5500,Retail-Auto Dealers & Gasoline Stations,07 Trade & Services,United States,DE,0731,operating,Large accelerated filer,2
+900391,NATUZZI S P A,2510,Household Furniture,04 Manufacturing,Italy,,1231,other,Non-accelerated filer,2
 901491,PAPA JOHNS INTERNATIONAL INC,5812,Retail-Eating  Places,07 Trade & Services,United States,DE,1227,operating,Large accelerated filer,2
 901832,ASTRAZENECA PLC,2834,Pharmaceutical Preparations,03 Life Sciences,United Kingdom,X0,1231,other,Large accelerated filer,2
 902791,BARRETT BUSINESS SERVICES INC,7363,Services-Help Supply Services,07 Trade & Services,United States,MD,1231,operating,Large accelerated filer,2
@@ -1891,7 +1891,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1276520,GENWORTH FINANCIAL INC,6311,Life Insurance,02 Finance,United States,DE,1231,operating,Large accelerated filer,2
 1277866,ENDEAVOUR SILVER CORP,1040,Gold and Silver Ores,01 Energy & Transportation,"British Columbia, Canada",A1,1231,other,Accelerated filer,2
 1277902,MVB FINANCIAL CORP,6022,State Commercial Banks,02 Finance,United States,WV,1231,operating,Accelerated filer,2
-1278021,MARKETAXESS HOLDINGS INC,6211,"Security Brokers, Dealers & Flotation Companies",09 Crypto Assets,United States,,1231,operating,Large accelerated filer,2
 1278027,"B&G Foods, Inc.",2000,Food and Kindred Products,04 Manufacturing,United States,DE,0102,operating,Accelerated filer,2
 1279495,BAYTEX ENERGY CORP.,1381,Drilling Oil & Gas Wells,01 Energy & Transportation,"Alberta, Canada",,,other,,2
 1279704,"Cellectar Biosciences, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
@@ -2806,7 +2805,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1570827,"Victory Capital Holdings, Inc.",6282,Investment Advice,02 Finance,United States,DE,1231,operating,Large accelerated filer,2
 1571123,Science Applications International Corp,7373,Services-Computer Integrated Systems Design,06 Technology,United States,DE,0129,operating,Large accelerated filer,2
 1571283,"Rexford Industrial Realty, Inc.",6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,MD,1231,operating,Large accelerated filer,2
-1571776,Cherry Hill Mortgage Investment Corp,6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,MD,1231,operating,Accelerated filer<br>Smaller reporting company,2
 1571934,TAO Synergies Inc.,6199,Finance Services,09 Crypto Assets,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1571949,"Intercontinental Exchange, Inc.",6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",09 Crypto Assets,United States,DE,1231,operating,Large accelerated filer,2
 1571996,Dell Technologies Inc.,3571,Electronic Computers,06 Technology,United States,TX,0129,operating,Large accelerated filer,2
@@ -4441,7 +4439,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1888525,MindForge Inc.,7370,"Services-Computer Programming, Data Processing, Etc.",06 Technology,China,E9,0630,other,Non-accelerated filer<br>Emerging growth company,2
 1888654,"5E Advanced Materials, Inc.",1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),01 Energy & Transportation,United States,,0630,operating,<br>Emerging growth company,2
 1888886,Structure Therapeutics Inc.,2834,Pharmaceutical Preparations,03 Life Sciences,United States,E9,1231,operating,Large accelerated filer,2
-1888980,"LEAD REAL ESTATE CO., LTD",1531,Operative Builders,05 Real Estate & Construction,Japan,M0,0630,other,Non-accelerated filer<br>Emerging growth company,2
 1889109,"BELITE BIO, INC",2834,Pharmaceutical Preparations,03 Life Sciences,United States,E9,1231,other,Large accelerated filer,2
 1889123,"Fold Holdings, Inc.",6199,Finance Services,09 Crypto Assets,United States,DE,1231,operating,<br>Emerging growth company,2
 1889539,"Corebridge Financial, Inc.",6311,Life Insurance,02 Finance,United States,DE,1231,operating,Large accelerated filer,2
@@ -4861,7 +4858,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2007191,Telix Pharmaceuticals Ltd,2834,Pharmaceutical Preparations,03 Life Sciences,Australia,C3,1231,other,Large accelerated filer,2
 2007587,"American Integrity Insurance Group, Inc.",6331,"Fire, Marine & Casualty Insurance",02 Finance,United States,,1231,operating,<br>Emerging growth company,2
 2007596,"TWFG, Inc.",6411,"Insurance Agents, Brokers & Service",02 Finance,United States,DE,1231,operating,<br>Emerging growth company,2
-2007599,"Robot Consulting Co., Ltd.",7370,"Services-Computer Programming, Data Processing, Etc.",06 Technology,Japan,M0,0331,other,Non-accelerated filer<br>Emerging growth company,2
 2007691,Ionic Digital Inc.,6199,Finance Services,09 Crypto Assets,United States,DE,1224,operating,<br>Emerging growth company,2
 2007702,"Cellyan Biotechnology Co., Ltd",5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",07 Trade & Services,Hong Kong,E9,0331,other,Non-accelerated filer<br>Emerging growth company,2
 2007825,"Infleqtion, Inc.",7374,Services-Computer Processing & Data Preparation,06 Technology,United States,DE,1231,operating,<br>Emerging growth company,2
@@ -5245,6 +5241,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2081536,White Pearl Acquisition Corp.,6770,Blank Checks,05 Real Estate & Construction,United States,D8,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 2081690,Vernal Capital Acquisition Corp.,6770,Blank Checks,05 Real Estate & Construction,Singapore,E9,0131,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 2081909,SilverBox Corp V,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
+2082119,KRAKacquisition Corp,6770,Blank Checks,05 Real Estate & Construction,Cayman Islands,E9,1231,operating,<br>Emerging growth company,2
 2082149,Daedalus Special Acquisition Corp.,6770,Blank Checks,05 Real Estate & Construction,United Kingdom,E9,1231,operating,<br>Emerging growth company,2
 2082247,"FedEx Freight Holding Company, Inc.",4513,Air Courier Services,01 Energy & Transportation,United States,DE,0531,operating,Non-accelerated filer,2
 2082526,Aeon Acquisition I Corp.,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
@@ -5487,6 +5484,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2133239,Southern Cross Acquisition II Corp.,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,other,<br>Emerging growth company,2
 2133719,NorthStrive Acquisition Corp I.,6770,Blank Checks,01 Energy & Transportation,Cayman Islands,E9,1231,other,<br>Emerging growth company,2
 2133939,Football Manager SPAC Inc.,6770,Blank Checks,01 Energy & Transportation,Italy,E9,1231,other,<br>Emerging growth company,2
+2134688,Sysco Holdings Corp,5140,Wholesale-Groceries & Related Products,07 Trade & Services,United States,DE,0627,other,,2
 2134856,Xterax Corp II,6770,Blank Checks,04 Manufacturing,United States,E9,1231,operating,<br>Emerging growth company,2
 2136387,Real REMAX Group Inc.,6531,Real Estate Agents & Managers (For Others),05 Real Estate & Construction,United States,DE,1231,other,Accelerated filer,2
 2136530,Meridian3 Industrials Acquisition Corp,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,<br>Emerging growth company,2
