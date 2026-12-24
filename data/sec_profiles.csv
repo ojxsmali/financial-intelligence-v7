@@ -2679,6 +2679,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1532286,"Nine Energy Service, Inc.",1389,"Oil & Gas Field Services, NEC",01 Energy & Transportation,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1532619,Power REIT,6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,MD,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
 1533040,Phio Pharmaceuticals Corp.,2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
+1533232,Brookfield Renewable Partners L.P.,4911,Electric Services,01 Energy & Transportation,Bermuda,D0,1231,other,Large accelerated filer,2
 1533615,Chiron Real Estate Inc.,6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,MD,1231,operating,Accelerated filer,2
 1533743,"Processa Pharmaceuticals, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,<br>Emerging growth company,2
 1533924,Amplify Energy Corp.,1311,Crude Petroleum & Natural Gas,01 Energy & Transportation,United States,,1231,operating,Accelerated filer<br>Smaller reporting company,2
@@ -3067,7 +3068,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1631574,"Wave Life Sciences, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Large accelerated filer,2
 1631596,KKR Real Estate Finance Trust Inc.,6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,MD,1231,operating,Accelerated filer,2
 1631761,Yiren Digital Ltd.,6199,Finance Services,02 Finance,China,E9,1231,other,Non-accelerated filer,2
-1632127,"Cable One, Inc.",4841,Cable & Other Pay Television Services,06 Technology,United States,DE,1231,operating,Large accelerated filer,2
 1632790,"ENERGIZER HOLDINGS, INC.",3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",04 Manufacturing,United States,MO,0930,operating,Large accelerated filer,2
 1632970,"American Healthcare REIT, Inc.",6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,MD,1231,operating,Large accelerated filer,2
 1633336,"Crescent Capital BDC, Inc.",,,,United States,MD,1231,operating,Accelerated filer,2
@@ -3792,7 +3792,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1791703,Titan Mining Corp,1040,Gold and Silver Ores,01 Energy & Transportation,United States,A1,1231,other,<br>Emerging growth company,2
 1791706,Li Auto Inc.,3711,Motor Vehicles & Passenger Car Bodies,04 Manufacturing,China,E9,1231,other,Large accelerated filer,2
 1791725,"Huadi International Group Co., Ltd.",3317,Steel Pipe & Tubes,04 Manufacturing,China,E9,0930,other,Non-accelerated filer<br>Emerging growth company,2
-1791863,Brookfield Renewable Corp,4911,Electric Services,01 Energy & Transportation,United States,A1,1231,other,Large accelerated filer,2
 1791942,JBS N.V.,2011,Meat Packing Plants,04 Manufacturing,Netherlands,P7,,operating,Large accelerated filer,2
 1792030,IM Cannabis Corp.,2833,Medicinal Chemicals & Botanical Products,03 Life Sciences,Israel,A1,1231,other,Non-accelerated filer<br>Emerging growth company,2
 1792044,Viatris Inc,2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Large accelerated filer,2
@@ -4341,7 +4340,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1867096,"Xeris Biopharma Holdings, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,,1231,operating,Large accelerated filer,2
 1867102,Vertical Aerospace Ltd.,3721,Aircraft,04 Manufacturing,United Kingdom,E9,1231,other,Accelerated filer<br>Emerging growth company,2
 1867729,WeRide Inc.,7373,Services-Computer Integrated Systems Design,06 Technology,China,E9,1231,other,Large accelerated filer,2
-1867834,Bragg Gaming Group Inc.,7377,Services-Computer Rental & Leasing,07 Trade & Services,"Ontario, Canada",Z4,1231,other,<br>Emerging growth company,2
 1867949,"Chicago Atlantic Real Estate Finance, Inc.",6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,MD,1231,operating,<br>Emerging growth company,2
 1868159,"Lineage, Inc.",6798,Real Estate Investment Trusts,05 Real Estate & Construction,United States,MD,1231,operating,Large accelerated filer,2
 1868275,Constellation Energy Corp,4911,Electric Services,01 Energy & Transportation,United States,PA,1231,operating,Large accelerated filer,2
@@ -4470,7 +4468,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1898718,GMR Solutions Inc.,4700,Transportation Services,01 Energy & Transportation,United States,DE,1231,operating,Non-accelerated filer,2
 1898722,Modern Mining Technology Corp.,4953,Refuse Systems,01 Energy & Transportation,"British Columbia, Canada",A1,1231,other,,2
 1898766,Trio Petroleum Corp,1311,Crude Petroleum & Natural Gas,01 Energy & Transportation,United States,DE,1031,operating,<br>Emerging growth company,2
-1898795,"LiveWire Group, Inc.",3751,"Motorcycles, Bicycles & Parts",04 Manufacturing,United States,DE,1231,operating,<br>Emerging growth company,2
 1899005,Beamr Imaging Ltd.,7372,Services-Prepackaged Software,06 Technology,Israel,L3,1231,other,Non-accelerated filer<br>Emerging growth company,2
 1899123,Bitdeer Technologies Group,6199,Finance Services,09 Crypto Assets,Singapore,E9,1231,other,Large accelerated filer,2
 1899287,"Amprius Technologies, Inc.",3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",04 Manufacturing,United States,DE,1231,operating,<br>Emerging growth company,2
@@ -5438,7 +5435,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2115436,ExxonMobil Holdings Corp,2911,Petroleum Refining,01 Energy & Transportation,United States,TX,1231,operating,Large accelerated filer,2
 2116105,Futurewave Acquisition Corp,6770,Blank Checks,05 Real Estate & Construction,United States,E9,0331,operating,<br>Emerging growth company,2
 2116230,Southern Cross Acquisition I Corp.,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
-2118032,Research Alliance Corp III,2834,Pharmaceutical Preparations,03 Life Sciences,United States,E9,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 2118195,"Applied Aerospace & Defense, Inc.",3728,"Aircraft Parts & Auxiliary Equipment, NEC",04 Manufacturing,United States,DE,1231,operating,Non-accelerated filer<br>Emerging growth company,2
 2119292,Pasqal Holding SA,7374,Services-Computer Processing & Data Preparation,06 Technology,France,I0,1231,other,,2
 2119322,Digimarc Corp,7373,Services-Computer Integrated Systems Design,06 Technology,United States,OR,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
@@ -5459,7 +5455,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2126043,Cartesian Growth Corp IV,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,<br>Emerging growth company,2
 2126198,Expro Ltd,1389,"Oil & Gas Field Services, NEC",01 Energy & Transportation,Cayman Islands,E9,1231,operating,Large accelerated filer,2
 2127043,Jersey Mike's Subs Inc.,5812,Retail-Eating  Places,07 Trade & Services,United States,DE,1228,operating,Non-accelerated filer,2
-2128045,Bleichroeder Acquisition Corp. III,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,<br>Emerging growth company,2
 2128115,Ares Acquisition Corp III,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,<br>Emerging growth company,2
 2128462,Three Lions Acquisition Corp.,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,other,<br>Emerging growth company,2
 2128626,Vylor Inc.,0100,Agricultural Production-Crops,08 Industrial Applications and Services,United States,DE,1231,other,,2
