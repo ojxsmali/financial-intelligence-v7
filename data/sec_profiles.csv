@@ -3746,6 +3746,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1785056,"Interactive Strength, Inc.",3600,Electronic & Other Electrical Equipment (No Computer Equip),04 Manufacturing,United States,DE,1231,operating,<br>Emerging growth company,2
 1785279,"Metagenomi Therapeutics, Inc.",2836,"Biological Products, (No Diagnostic Substances)",03 Life Sciences,United States,,1231,operating,<br>Emerging growth company,2
 1785424,"Katapult Holdings, Inc.",7359,"Services-Equipment Rental & Leasing, NEC",07 Trade & Services,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company,2
+1785530,"Ambros Therapeutics, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,<br>Emerging growth company,2
 1785566,Zhongchao Inc.,8200,Services-Educational Services,07 Trade & Services,China,E9,1231,other,Non-accelerated filer,2
 1785680,BitVentures Ltd,6282,Investment Advice,02 Finance,Hong Kong,E9,0630,other,Non-accelerated filer,2
 1785971,BlackRock Health Sciences Term Trust,,,,United States,MD,1231,other,,2
@@ -4136,7 +4137,6 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1840616,New Found Gold Corp.,1040,Gold and Silver Ores,01 Energy & Transportation,"Ontario, Canada",A1,1231,other,<br>Emerging growth company,2
 1840706,SOPHiA GENETICS SA,7374,Services-Computer Processing & Data Preparation,06 Technology,Switzerland,V8,1231,other,Accelerated filer<br>Emerging growth company,2
 1840776,"Hagerty, Inc.",6411,"Insurance Agents, Brokers & Service",02 Finance,United States,DE,1231,operating,Accelerated filer,2
-1840780,Local Bounti Corporation/DE,0100,Agricultural Production-Crops,08 Industrial Applications and Services,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 1840856,"SOUNDHOUND AI, INC.",7372,Services-Prepackaged Software,06 Technology,United States,DE,1231,operating,Large accelerated filer,2
 1840877,"Envoy Medical, Inc.",3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",08 Industrial Applications and Services,United States,,1231,operating,<br>Emerging growth company,2
 1841156,"Paymentus Holdings, Inc.",7389,"Services-Business Services, NEC",07 Trade & Services,United States,DE,1231,operating,Large accelerated filer,2
@@ -4540,6 +4540,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 1928340,GOLDEN HEAVEN GROUP HOLDINGS LTD.,7990,Services-Miscellaneous Amusement & Recreation,07 Trade & Services,China,E9,0930,other,Non-accelerated filer<br>Emerging growth company,2
 1928446,"Granite Ridge Resources, Inc.",1311,Crude Petroleum & Natural Gas,01 Energy & Transportation,United States,,1231,operating,Accelerated filer,2
 1928581,GMEX Robotics Corp,3949,"Sporting & Athletic Goods, NEC",04 Manufacturing,Australia,E9,0630,other,Non-accelerated filer<br>Emerging growth company,2
+1928948,High-Trend International Group,4412,Deep Sea Foreign Transportation of  Freight,01 Energy & Transportation,Singapore,E9,1031,other,Non-accelerated filer<br>Emerging growth company,2
 1929561,"RXO, Inc.",4700,Transportation Services,01 Energy & Transportation,United States,DE,1231,operating,Large accelerated filer,2
 1929783,WORK Medical Technology Group LTD,3841,Surgical & Medical Instruments & Apparatus,08 Industrial Applications and Services,New Zealand,F4,0930,other,Non-accelerated filer<br>Emerging growth company,2
 1929908,Black Mammoth Metals Corp,1000,Metal Mining,01 Energy & Transportation,"British Columbia, Canada",A1,1231,other,,2
@@ -5259,6 +5260,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2085187,"Bob's Discount Furniture, Inc.",5712,Retail-Furniture Stores,07 Trade & Services,United States,DE,0103,operating,Non-accelerated filer,2
 2085408,General Purpose Acquisition Corp.,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 2085485,APEX Tech Acquisition Inc.,6770,Blank Checks,05 Real Estate & Construction,United States,E9,0831,operating,<br>Emerging growth company,2
+2085659,"EigenQ Holdings, Inc",7372,Services-Prepackaged Software,06 Technology,United States,E9,1231,operating,<br>Emerging growth company,2
 2085932,Energy Transition Special Opportunities,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 2086263,Soren Acquisition Corp.,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,<br>Emerging growth company,2
 2086264,Vine Hill Capital Investment Corp. II,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
@@ -5450,6 +5452,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2126043,Cartesian Growth Corp IV,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,<br>Emerging growth company,2
 2126198,Expro Ltd,1389,"Oil & Gas Field Services, NEC",01 Energy & Transportation,Cayman Islands,E9,1231,operating,Large accelerated filer,2
 2127043,Jersey Mike's Subs Inc.,5812,Retail-Eating  Places,07 Trade & Services,United States,DE,1228,operating,Non-accelerated filer,2
+2128045,Inflection Point Mach X Bleichroeder Corp.,3760,Guided Missiles & Space Vehicles & Parts,04 Manufacturing,United States,E9,1231,operating,<br>Emerging growth company,2
 2128115,Ares Acquisition Corp III,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,<br>Emerging growth company,2
 2128462,Three Lions Acquisition Corp.,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,other,<br>Emerging growth company,2
 2128626,Vylor Inc.,0100,Agricultural Production-Crops,08 Industrial Applications and Services,United States,DE,1231,other,,2
@@ -5459,6 +5462,7 @@ cik,sec_name,sic,sic_description,owner_org,country,state_of_incorporation,fiscal
 2130357,"Anthropic, PBC",7372,Services-Prepackaged Software,06 Technology,United States,DE,1231,other,,2
 2130386,Yorkville International Capital Corp.,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
 2130606,"Obsidian Therapeutics, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,,1231,operating,Non-accelerated filer<br>Emerging growth company,2
+2130999,"Axiom Solutions International, Inc.",3672,Printed Circuit Boards,04 Manufacturing,United States,TX,0331,other,,2
 2131303,SPACCircle Acquisition Corp.,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,other,<br>Emerging growth company,2
 2131350,B&R Technology Merger Corp.,6770,Blank Checks,05 Real Estate & Construction,United States,E9,1231,operating,<br>Emerging growth company,2
 2131524,"Braveheart Bio, Inc.",2834,Pharmaceutical Preparations,03 Life Sciences,United States,DE,1231,operating,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,2
